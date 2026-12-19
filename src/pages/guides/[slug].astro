@@ -1,0 +1,34 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+
+export async function getStaticPaths() {
+  const guides = await getCollection('guides');
+  return guides.map((guide) => ({ params: { slug: guide.id }, props: { guide } }));
+}
+const { guide } = Astro.props;
+const { Content } = await render(guide);
+const date = guide.data.pubDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: guide.data.title,
+  description: guide.data.description,
+  datePublished: guide.data.pubDate.toISOString(),
+  author: { '@type': 'Person', name: 'Walid Farhani' },
+  publisher: { '@type': 'Organization', name: 'Shelflume' },
+  inLanguage: 'en-US'
+};
+---
+<Base title={guide.data.title} description={guide.data.description} path={`/guides/${guide.id}`}>
+  <article class="wrap page prose">
+    <p class="eyebrow">{guide.data.category}</p>
+    <h1>{guide.data.title}</h1>
+    <p class="lead">{guide.data.description}</p>
+    <p class="small">By Walid Farhani · {date} · {guide.data.readingMinutes} min read · For {guide.data.audience}</p>
+    <Content />
+    <div class="notice"><strong>How Shelflume works:</strong> our own books are labelled as ours. We do not sell positive verdicts, star ratings, or Amazon reviews. See our <a href="/editorial-policy">editorial policy</a> and <a href="/affiliate-disclosure">affiliate disclosure</a>.</div>
+    <p><a href="/guides">← All Shelflume guides</a> · <a href="/book-matchmaker">Try the Book Matchmaker</a></p>
+  </article>
+  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+</Base>

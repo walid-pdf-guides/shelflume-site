@@ -14,3 +14,5 @@ label{font-weight:750;display:block;margin:16px 0 6px}select,input,textarea{widt
 footer{margin-top:50px;background:#12324a;color:#dbeafe;padding:42px 0}footer a{color:#f4c95d}.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}.small{font-size:.92rem;color:#b8c7d6}
 @media(max-width:850px){.hero,.grid,.grid2,.foot{grid-template-columns:1fr}.links{display:none}.hero{padding-top:42px}}
 @media print{header.site,footer,.actions{display:none}body{background:white}.card{box-shadow:none}}
+
+.prose table{border-collapse:collapse;width:100%;margin:18px 0}.prose th,.prose td{border:1px solid var(--line);padding:10px;text-align:left}.prose th{background:#fff3d6}.prose h2{margin-top:1.4em}.prose h3{margin-top:1.2em}.small{color:var(--muted);font-size:.92rem}
