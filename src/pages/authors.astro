@@ -1,0 +1,15 @@
+---
+import SectionPage from '../components/SectionPage.astro';
+import { site } from '../data/site';
+---
+<SectionPage title="For Authors" description="Submit a children’s, bilingual, educational, or cozy fiction book for Shelflume editorial consideration." eyebrow="Indie author spotlight" intro="Shelflume accepts a small number of books that fit our shelves. Submission is free, publication is never guaranteed, and paid spotlights are always labelled Sponsored." path="/authors">
+  <section class="grid2">
+    <article class="card"><h3>What fits</h3><ul><li>Children’s picture books and early readers</li><li>Bilingual or Arabic-learning books</li><li>Teacher and classroom resources</li><li>Cozy mystery and romantic suspense</li></ul></article>
+    <article class="card"><h3>Our rules</h3><ul><li>No paid positive verdicts or star ratings</li><li>No Amazon reviews, ever</li><li>Sponsored material is clearly labelled</li><li>We may decline any book that does not fit</li></ul></article>
+  </section>
+  <section class="card prose">
+    <h2>Submit for consideration</h2>
+    <p>Email the title, author name, age or genre fit, a short description, and a legal purchase link. Do not send manuscripts unless we ask.</p>
+    <p><a class="btn" href={`mailto:${site.email}?subject=Shelflume%20book%20submission`}>Email a submission</a></p>
+  </section>
+</SectionPage>

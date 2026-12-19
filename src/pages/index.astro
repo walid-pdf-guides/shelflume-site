@@ -1,0 +1,59 @@
+---
+import Base from '../layouts/Base.astro';
+import { ownBooks } from '../data/site';
+---
+<Base path="/">
+  <div class="wrap hero">
+    <div>
+      <p class="eyebrow">For parents, teachers & cozy readers</p>
+      <h1>Find the right book for every reader.</h1>
+      <p class="lead">Shelflume turns endless book lists into clear choices: age fit, language, reading time, classroom use, discussion questions, and honest notes about who each book is really for.</p>
+      <div class="actions">
+        <a class="btn" href="/book-matchmaker">Try the Book Matchmaker</a>
+        <a class="btn alt" href="/bilingual-books">Explore bilingual books</a>
+      </div>
+    </div>
+    <aside class="shelf" aria-label="Shelflume bookshelf illustration">
+      <p class="eyebrow" style="color:#f4c95d">The Shelflume shelf</p>
+      <h3>One shelf. Four reading paths.</h3>
+      <div class="books"><div class="book b1">Kids</div><div class="book b2">Bilingual</div><div class="book b3">Novels</div><div class="book b4">Classroom</div><div class="book b5">Tools</div></div>
+      <p>Start with the reader, not the algorithm.</p>
+    </aside>
+  </div>
+
+  <section class="wrap">
+    <p class="eyebrow">Choose your path</p>
+    <h2>Guides built around real reading moments</h2>
+    <div class="grid">
+      <article class="card"><span class="pill">Ages 0–12</span><h3>Kids’ Books</h3><p>Picture books and early chapter books matched by age, theme, read-aloud time, and the conversation you want to have after the last page.</p><a href="/kids-books">Browse kids’ guides →</a></article>
+      <article class="card"><span class="pill">Arabic + English</span><h3>Bilingual Reading</h3><p>Books and workbooks for families raising Arabic-speaking or bilingual children in the US and Canada, with practical ways to use both languages at home.</p><a href="/bilingual-books">Browse bilingual guides →</a></article>
+      <article class="card"><span class="pill">Adult fiction</span><h3>Cozy Novels</h3><p>Romantic suspense and cozy mystery picks with series order, content notes, mood, pacing, and “read this if you loved…” paths.</p><a href="/novels">Browse novel guides →</a></article>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <p class="eyebrow">From our own shelf</p>
+    <h2>Books by Walid Farhani</h2>
+    <p class="lead">Shelflume is created by a teacher and author. These are our own books, clearly labelled wherever they appear.</p>
+    <div class="grid2">
+      {ownBooks.map((book) => (
+        <article class="card">
+          <span class="pill">{book.category}</span>
+          <h3>{book.title}</h3>
+          <strong>{book.audience}</strong>
+          <p>{book.blurb}</p>
+          <a href={book.href}>See the guide path →</a>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="card">
+      <p class="eyebrow">Free tools</p>
+      <h2>Make reading easier this week</h2>
+      <p>Use the Book Matchmaker to narrow a choice in under a minute, or open Teacher Tools for discussion questions and a printable reading log.</p>
+      <div class="actions"><a class="btn" href="/book-matchmaker">Book Matchmaker</a><a class="btn alt" href="/teacher-tools">Teacher Tools</a></div>
+    </div>
+  </section>
+</Base>

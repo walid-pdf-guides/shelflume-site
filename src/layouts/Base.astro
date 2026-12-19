@@ -1,0 +1,65 @@
+---
+import '../styles/global.css';
+import { site } from '../data/site';
+const { title = site.name, description = site.description, path = '/' } = Astro.props;
+const fullTitle = title === site.name ? `${site.name} — ${site.tagline}` : `${title} | ${site.name}`;
+const canonical = new URL(path, Astro.site).toString();
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: site.name,
+  url: Astro.site?.toString(),
+  description: site.description,
+  inLanguage: 'en-US'
+};
+---
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta name="twitter:card" content="summary" />
+    <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+  </head>
+  <body>
+    <header class="site">
+      <div class="wrap nav">
+        <a class="brand" href="/"><span class="logo">✦</span>{site.name}</a>
+        <nav class="links" aria-label="Main navigation">
+          <a href="/kids-books">Kids’ Books</a>
+          <a href="/bilingual-books">Bilingual</a>
+          <a href="/novels">Novels</a>
+          <a href="/teacher-tools">Teacher Tools</a>
+          <a href="/book-matchmaker">Book Matchmaker</a>
+          <a href="/authors">For Authors</a>
+        </nav>
+      </div>
+    </header>
+    <main><slot /></main>
+    <footer>
+      <div class="wrap foot">
+        <div>
+          <h3 style="color:white">{site.name}</h3>
+          <p class="small">{site.tagline} Practical book guides for parents, teachers, and cozy readers in the US and Canada.</p>
+        </div>
+        <div>
+          <strong>Explore</strong>
+          <p><a href="/kids-books">Kids’ books</a><br /><a href="/bilingual-books">Bilingual books</a><br /><a href="/novels">Novels</a><br /><a href="/teacher-tools">Teacher tools</a></p>
+        </div>
+        <div>
+          <strong>Trust</strong>
+          <p><a href="/about">About</a><br /><a href="/editorial-policy">Editorial policy</a><br /><a href="/affiliate-disclosure">Affiliate disclosure</a><br /><a href="/privacy">Privacy</a><br /><a href="/contact">Contact</a></p>
+        </div>
+      </div>
+      <div class="wrap small">© {new Date().getFullYear()} {site.name}. Book covers and titles belong to their respective owners.</div>
+    </footer>
+  </body>
+</html>

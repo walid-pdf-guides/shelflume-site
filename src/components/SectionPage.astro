@@ -1,0 +1,12 @@
+---
+import Base from '../layouts/Base.astro';
+const { title, description, eyebrow, intro, path } = Astro.props;
+---
+<Base title={title} description={description} path={path}>
+  <div class="wrap page">
+    <p class="eyebrow">{eyebrow}</p>
+    <h1>{title}</h1>
+    <p class="lead">{intro}</p>
+    <slot />
+  </div>
+</Base>

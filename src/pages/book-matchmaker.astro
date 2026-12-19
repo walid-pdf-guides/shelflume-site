@@ -1,0 +1,30 @@
+---
+import SectionPage from '../components/SectionPage.astro';
+---
+<SectionPage title="Book Matchmaker" description="Answer four quick questions and get a Shelflume reading path for a child, classroom, or adult reader." eyebrow="Under one minute" intro="Tell us who is reading and what kind of moment you want. We will point you to the right Shelflume shelf." path="/book-matchmaker">
+  <section class="card prose">
+    <label for="reader">Who is the book for?</label>
+    <select id="reader"><option value="child">A child</option><option value="bilingual">A bilingual Arabic–English family</option><option value="teacher">A classroom</option><option value="adult">An adult reader</option></select>
+    <label for="mood">What mood do you want?</label>
+    <select id="mood"><option value="calm">Calm and kind</option><option value="fun">Fun and curious</option><option value="learn">Learning a skill</option><option value="tension">Romance with tension</option></select>
+    <label for="time">How much time do you have?</label>
+    <select id="time"><option value="short">5–10 minutes</option><option value="medium">A few evenings</option><option value="series">A whole series</option></select>
+    <div class="actions"><button class="btn" id="match" type="button">Find my shelf</button></div>
+    <div class="result" id="matchResult" aria-live="polite">Your recommendation will appear here.</div>
+  </section>
+  <script>
+    const paths = {
+      child: ['Kids’ Books', '/kids-books', 'Start with age-fit picture books, read-aloud time, and one good question after the story.'],
+      bilingual: ['Bilingual Arabic–English Books', '/bilingual-books', 'Start with script, transliteration, and how much Arabic appears on each page.'],
+      teacher: ['Teacher Tools', '/teacher-tools', 'Start with discussion questions, printable logs, and five-minute classroom kits.'],
+      adult: ['Cozy Mystery & Romantic Suspense', '/novels', 'Start with series order, mood, pacing, and content notes before you buy.']
+    };
+    document.getElementById('match').addEventListener('click', () => {
+      const reader = document.getElementById('reader').value;
+      const mood = document.getElementById('mood').value;
+      const time = document.getElementById('time').value;
+      const [name, href, text] = paths[reader];
+      document.getElementById('matchResult').innerHTML = `<h3>Your shelf: ${name}</h3><p>${text}</p><p><strong>Mood:</strong> ${mood} · <strong>Time:</strong> ${time}</p><a class="btn" href="${href}">Open this shelf</a>`;
+    });
+  </script>
+</SectionPage>

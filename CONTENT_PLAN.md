@@ -1,0 +1,16 @@
+# Shelflume — first 12 articles
+
+1. How to Choose Bilingual Arabic–English Books for Kids
+2. Best Bedtime Picture Books by Age: 2, 4, and 6
+3. Picture Books About Kindness for Kindergarten, With Classroom Activities
+4. Arabic Letter Workbooks That Children Actually Finish
+5. Dinosaur Books for Curious 5-Year-Olds
+6. Read-Aloud Routines for Bilingual Homes in the US and Canada
+7. Romantic Suspense Series to Binge in Order
+8. Clean Romantic Suspense With Real Tension
+9. Cozy Mysteries With a Librarian Detective
+10. AI Tools for Teachers: Lesson Planning Without Losing Your Voice
+11. Discussion Questions That Work for Almost Any Picture Book
+12. Books Like Hollow Creek: Small-Town Romantic Suspense Paths
+
+Publishing rhythm: 3 strong articles per week after batch approval.

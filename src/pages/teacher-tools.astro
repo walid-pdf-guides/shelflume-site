@@ -1,0 +1,36 @@
+---
+import SectionPage from '../components/SectionPage.astro';
+---
+<SectionPage title="Teacher & Student Tools" description="Free reading tools for teachers and students: discussion questions, reading logs, and classroom book kits." eyebrow="Free classroom tools" intro="Small tools that save preparation time and turn a good book into a good lesson." path="/teacher-tools">
+  <section class="grid2">
+    <article class="card">
+      <h3>Discussion Question Generator</h3>
+      <p>Choose a focus and get three ready-to-ask questions for any story.</p>
+      <label for="focus">Focus</label>
+      <select id="focus"><option value="kindness">Kindness and choices</option><option value="courage">Courage</option><option value="prediction">Prediction</option><option value="vocabulary">Vocabulary</option></select>
+      <div class="actions"><button class="btn" id="makeQuestions" type="button">Generate questions</button></div>
+      <div class="result" id="questions" aria-live="polite">Your questions will appear here.</div>
+    </article>
+    <article class="card">
+      <h3>Printable Reading Log</h3>
+      <p>Print a simple weekly log for home or classroom. No account, no child data collected.</p>
+      <table style="width:100%;border-collapse:collapse">
+        <thead><tr><th style="text-align:left;border-bottom:1px solid #ddd;padding:8px">Day</th><th style="text-align:left;border-bottom:1px solid #ddd;padding:8px">Book</th><th style="text-align:left;border-bottom:1px solid #ddd;padding:8px">Minutes</th><th style="text-align:left;border-bottom:1px solid #ddd;padding:8px">★</th></tr></thead>
+        <tbody>{['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].map(day => <tr><td style="border-bottom:1px solid #eee;padding:10px">{day}</td><td style="border-bottom:1px solid #eee"></td><td style="border-bottom:1px solid #eee"></td><td style="border-bottom:1px solid #eee"></td></tr>)}</tbody>
+      </table>
+      <div class="actions"><button class="btn alt" onclick="window.print()" type="button">Print this page</button></div>
+    </article>
+  </section>
+  <script>
+    const sets = {
+      kindness: ['Who needed help in the story, and who noticed first?', 'What small kind choice changed what happened next?', 'What could you do this week that is kind in the same way?'],
+      courage: ['When was the character scared but still moving?', 'What helped them take the next step?', 'What is one brave-but-safe step you could take?'],
+      prediction: ['What clue tells you what may happen next?', 'What do you think the character will choose, and why?', 'What ending would surprise you in a good way?'],
+      vocabulary: ['Which new word sounded interesting?', 'Can you use that word in your own sentence?', 'Which word would you teach a friend from this book?']
+    };
+    document.getElementById('makeQuestions').addEventListener('click', () => {
+      const focus = document.getElementById('focus').value;
+      document.getElementById('questions').innerHTML = '<ol>' + sets[focus].map(q => `<li>${q}</li>`).join('') + '</ol>';
+    });
+  </script>
+</SectionPage>
