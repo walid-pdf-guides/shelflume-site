@@ -114,3 +114,7 @@ They can overlap, but it helps to keep a few titles that only come out at night.
 ## Closing
 
 You do not need a shelf of perfect books; you need a handful your child trusts, matched to the age they are right now. Start with one title from your child's age group above, read it three nights in a row, and watch whether the room gets quieter. That is the real test of a bedtime book — not whether it wins awards, but whether the last page feels like an ending everyone is ready for.
+
+## 🎁 Free printable gift
+
+Download our free [Bedtime Routine Chart (PDF)](/downloads/bedtime-routine-chart.pdf) — tick each step together, same order every night.

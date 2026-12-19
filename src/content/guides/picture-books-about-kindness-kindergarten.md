@@ -124,3 +124,7 @@ Try the wordless and unresolved titles first — *I Walk with Vanessa* and *Each
 ## Closing
 
 Kindness at five is not a poster; it is moves a child can make with hands, words, and time. Read one book slowly, ask one real question, then watch for the moment a child tries the move themselves. That moment, noticed and named, is the curriculum.
+
+## 🎁 Free printable gift
+
+Download our free [Kindness Activity Pack (PDF)](/downloads/kindness-activity-pack.pdf) — a 5-day kindness challenge with discussion prompts and a drawing page.

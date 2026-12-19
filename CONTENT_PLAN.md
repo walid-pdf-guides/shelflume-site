@@ -13,7 +13,7 @@
 11. Discussion Questions That Work for Almost Any Picture Book
 12. Books Like Hollow Creek: Small-Town Romantic Suspense Paths
 
-Publishing rhythm: 3 strong articles per week after batch approval.
+Publishing rhythm: 3 articles per day (changed by Walid 2026-12-19), with free printable gift PDFs on kids/bilingual/teacher articles.
 
 ## Language policy (decided by Walid, 2026-12-19)
 

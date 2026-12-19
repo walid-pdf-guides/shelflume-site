@@ -95,3 +95,7 @@ Research on bilingual development consistently finds that children can learn two
 
 **We don't read Arabic ourselves. Can we still use these books?**
 Yes — choose designs with transliteration as a helper, lean on the pictures, and let your child become the family expert on the Arabic words. Many heritage families start exactly there.
+
+## 🎁 Free printable gift
+
+Download our free [Bilingual Word Hunt (PDF)](/downloads/bilingual-word-hunt.pdf) — find one Arabic word together after every story.
