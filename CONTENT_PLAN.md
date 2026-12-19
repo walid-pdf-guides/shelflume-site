@@ -14,3 +14,10 @@
 12. Books Like Hollow Creek: Small-Town Romantic Suspense Paths
 
 Publishing rhythm: 3 strong articles per week after batch approval.
+
+## Language policy (decided by Walid, 2026-12-19)
+
+- No articles in Arabic.
+- English is the primary language (US/Canada audience, Walid's books are in English).
+- Translate only the best-performing English articles into French, Spanish, and German — adapted to each market's search terms and book availability, not word-for-word, with hreflang links between versions.
+- The bilingual Arabic–English pillar stays as an English-language topic for families in the US and Canada.
