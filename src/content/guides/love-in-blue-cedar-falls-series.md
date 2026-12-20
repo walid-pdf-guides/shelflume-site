@@ -32,7 +32,7 @@ Beyond the heat level above: if you want a mystery driving the plot, look instea
 
 ## The books in reading order
 
-### Book 1: The grumpy contractor and the optimistic bookstore owner
+### Book 1: Begin Again in Blue Cedar Falls
 
 The series opens with a classic collision: a grumpy contractor whose world is ordered, practical, and firmly closed to romance, and a relentlessly optimistic bookstore owner who treats the whole town as a story worth improving. He builds; she believes. The pleasure of this pairing is watching optimism stop looking naive and start looking like courage, while gruffness turns out to be a man who has simply been hurt in a way he has not named yet. A bookshop setting also makes this a natural entry point for readers who found us through bookish guides — there is something fitting about a series about finding home beginning among the shelves.
 
@@ -77,7 +77,7 @@ The thread under all three is homecoming: city burnout, old wounds, and lost dir
 
 The *Love in Blue Cedar Falls* books are available on Amazon in Kindle and paperback editions. These are direct links to our own books, shared for readers who want to continue from this guide.
 
-**Book 1**
+**Book 1 — Begin Again in Blue Cedar Falls**
 - [Kindle eBook on Amazon.com](https://www.amazon.com/dp/B0FG9DS14Y)
 - [Paperback on Amazon.com](https://www.amazon.com/dp/B0FYXDZBHY)
 
@@ -88,4 +88,4 @@ The *Love in Blue Cedar Falls* books are available on Amazon in Kindle and paper
 - [Kindle eBook on Amazon.com](https://www.amazon.com/dp/B0GC5GYVYD)
 - [Paperback on Amazon.com](https://www.amazon.com/dp/B0GCBYS4QQ)
 
-If a Colorado mountain town, a circle of friends, and steamy standalone romances with guaranteed happy endings sound like your next escape, start with Book 1 — then browse the rest of our shelves on [Our Books](/our-books) and similar paths in [Novels](/novels).
+If a Colorado mountain town, a circle of friends, and steamy standalone romances with guaranteed happy endings sound like your next escape, start with Begin Again in Blue Cedar Falls — then browse the rest of our shelves on [Our Books](/our-books) and similar paths in [Novels](/novels).

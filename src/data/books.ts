@@ -75,8 +75,8 @@ export const ownBookCatalog: OwnBook[] = [
     links: []
   },
   {
-    title: 'Love in Blue Cedar Falls · Book 1',
-    series: 'Love in Blue Cedar Falls',
+    title: 'Begin Again in Blue Cedar Falls',
+    series: 'Love in Blue Cedar Falls · Book 1',
     category: 'Small-Town Romance',
     audience: 'Adult readers',
     blurb: 'A grumpy contractor meets a relentlessly optimistic bookstore owner in a Colorado mountain town built on second chances.',
