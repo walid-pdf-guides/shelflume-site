@@ -8,6 +8,8 @@ readingMinutes: 6
 tags: ["young adult", "dystopian fantasy", "Aethelgard", "series reading order", "teen books"]
 ---
 
+![Aethelgard: The Lumina Bearer cover by Walid Farhani](/images/covers/aethelgard-lumina-bearer.png)
+
 *Disclosure: these are our own books, written by Shelflume creator Walid Farhani. The Amazon links below are direct links to our books, and we earn author royalties when they sell.*
 
 Some fantasy series ask for a month of your life. The Aetherian Chronicles asks for a weekend. Across three short volumes — each around a hundred pages — this young adult dystopian fantasy follows seventeen-year-old Elara from scavenger to guardian in a world scarred by cataclysm, ruled by forgotten technology, and held together by a peace that turns out to be a lie.
@@ -27,6 +29,8 @@ The shard makes her the Lumina Bearer — and a target. Professor Thorne, an obs
 At 97 pages, this is a novella-length opener, and it behaves like one: no long apprenticeship, no chapters of village life before the plot arrives. The discovery, the hunt, and the journey come fast. What gives it weight is the sibling bond at its center — Elara is not fighting for a throne, she is fighting to keep Finn alive — and the question underneath the adventure: what does it cost a person to become a symbol?
 
 ## Book 2: Aethelgard — Shadow of the Nexus
+
+![Aethelgard: The Shadow of the Nexus cover by Walid Farhani](/images/covers/aethelgard-shadow-nexus.png)
 
 Six months after Elara restored balance, the balance starts to rot. Her connection to the Nexus Core has awakened something ancient and malevolent: the Void Walkers, beings of corrupted Aether that spread like a shadow through the world she saved.
 

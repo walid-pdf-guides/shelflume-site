@@ -126,6 +126,7 @@ export const ownBookCatalog: OwnBook[] = [
     audience: 'Young adult readers',
     blurb: 'Seventeen-year-old scavenger Elara unearths a Lumina Shard and becomes the hunted Lumina Bearer in a world scarred by cataclysm.',
     guide: '/guides/aethelgard-aetherian-chronicles-series',
+    cover: '/images/covers/aethelgard-lumina-bearer.png',
     links: [{ label: 'Paperback (US)', href: 'https://www.amazon.com/dp/B0H4RNKXZ4' }]
   },
   {
@@ -135,6 +136,7 @@ export const ownBookCatalog: OwnBook[] = [
     audience: 'Young adult readers',
     blurb: 'Elara, Kaelen and a redeemed Valerius Thorne sail to the Shattered Isles to confront Malakor and the Void Walkers.',
     guide: '/guides/aethelgard-aetherian-chronicles-series',
+    cover: '/images/covers/aethelgard-shadow-nexus.png',
     links: [{ label: 'Paperback (US)', href: 'https://www.amazon.com/dp/B0H4YY2K6F' }]
   },
   {
