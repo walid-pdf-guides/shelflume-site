@@ -50,6 +50,8 @@ Second-chance romance lives or dies on whether the past feels real, and here it 
 
 ### Book 3: Home Again in Blue Cedar Falls
 
+![Home Again in Blue Cedar Falls cover by Walid Farhani](/images/covers/home-again-blue-cedar-falls.png)
+
 Book 3 continues the circle, following another member of the Blue Cedar Falls community into a standalone romance with its own guaranteed happily-ever-after. By this point the town itself is part of the reward: familiar faces from Books 1 and 2 reappear settled into their happiness, Main Street feels mapped, and the new couple's story gains warmth from everything around it. As with the earlier volumes, the focus stays on emotional, character-driven storytelling — two people, a community that refuses to let them hide, and a mountain town that keeps insisting nobody has to heal alone.
 
 ## Reading order, honestly

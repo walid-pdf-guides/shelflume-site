@@ -104,10 +104,20 @@ export const ownBookCatalog: OwnBook[] = [
     audience: 'Adult readers',
     blurb: 'Another standalone steamy romance with a guaranteed happily-ever-after in Blue Cedar Falls.',
     guide: '/guides/love-in-blue-cedar-falls-series',
+    cover: '/images/covers/home-again-blue-cedar-falls.png',
     links: [
       { label: 'Kindle (US)', href: 'https://www.amazon.com/dp/B0GC5GYVYD' },
       { label: 'Paperback (US)', href: 'https://www.amazon.com/dp/B0GCBYS4QQ' }
     ]
+  },
+  {
+    title: 'Breathe Again in Blue Cedar Falls',
+    series: 'Love in Blue Cedar Falls · Book 4 · Coming soon',
+    category: 'Small-Town Romance',
+    audience: 'Adult readers',
+    blurb: 'The next standalone small-town romance in Blue Cedar Falls, Colorado — coming soon.',
+    guide: '/guides/love-in-blue-cedar-falls-series',
+    links: []
   },
   {
     title: 'Alif Baa Quest: Arabic Alphabet Workbook for Kids',
