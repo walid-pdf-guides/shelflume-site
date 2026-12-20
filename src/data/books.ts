@@ -45,6 +45,33 @@ export const ownBookCatalog: OwnBook[] = [
     ]
   },
   {
+    title: 'Kissed by a Suspect',
+    series: 'Hollow Creek · Book 3 · Coming soon',
+    category: 'Romantic Suspense',
+    audience: 'Adult readers',
+    blurb: 'Baker Clara Nguyen gives an alibi, a job and her trust to Daniel Doyle, the prime suspect the whole town has already convicted.',
+    guide: '/guides/kissed-by-a-suspect-hollow-creek',
+    links: []
+  },
+  {
+    title: "The Innkeeper's Secret",
+    series: 'Hollow Creek · Book 4 · Coming soon',
+    category: 'Romantic Suspense',
+    audience: 'Adult readers',
+    blurb: 'Innkeeper Grace Holloway and Deputy Sam Reyes investigate a guest who checked in under a dead girl\u2019s name.',
+    guide: '/guides/the-innkeepers-secret-hollow-creek',
+    links: []
+  },
+  {
+    title: 'What the Creek Took',
+    series: 'Hollow Creek · Book 5 · Coming soon',
+    category: 'Romantic Suspense',
+    audience: 'Adult readers',
+    blurb: 'June and Cole\u2019s wedding — and the final truth about the night Emma Hart disappeared.',
+    guide: '/guides/what-the-creek-took-hollow-creek',
+    links: []
+  },
+  {
     title: 'Love in Blue Cedar Falls · Book 1',
     series: 'Love in Blue Cedar Falls',
     category: 'Small-Town Romance',
