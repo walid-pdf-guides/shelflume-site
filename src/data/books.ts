@@ -84,11 +84,11 @@ export const ownBookCatalog: OwnBook[] = [
     ]
   },
   {
-    title: 'Love in Blue Cedar Falls · Book 2',
-    series: 'Love in Blue Cedar Falls',
+    title: 'Feel Again in Blue Cedar Falls',
+    series: 'Love in Blue Cedar Falls · Book 2',
     category: 'Small-Town Romance',
     audience: 'Adult readers',
-    blurb: 'A single-dad fire chief gets a second chance with the one who got away.',
+    blurb: 'Chicago lawyer Grace Barnett never forgot the sad-eyed firefighter who vanished two years ago. Fire Chief Liam Callahan, widowed single dad, never expected her to walk into his town — or his pancake breakfast.',
     guide: '/guides/love-in-blue-cedar-falls-series',
     links: [{ label: 'Kindle (US)', href: 'https://www.amazon.com/dp/B0FYS1ZNX8' }]
   },

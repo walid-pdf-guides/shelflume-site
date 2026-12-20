@@ -36,9 +36,13 @@ Beyond the heat level above: if you want a mystery driving the plot, look instea
 
 The series opens with a classic collision: a grumpy contractor whose world is ordered, practical, and firmly closed to romance, and a relentlessly optimistic bookstore owner who treats the whole town as a story worth improving. He builds; she believes. The pleasure of this pairing is watching optimism stop looking naive and start looking like courage, while gruffness turns out to be a man who has simply been hurt in a way he has not named yet. A bookshop setting also makes this a natural entry point for readers who found us through bookish guides — there is something fitting about a series about finding home beginning among the shelves.
 
-### Book 2: The single-dad fire chief and the one who got away
+### Book 2: Feel Again in Blue Cedar Falls
 
-Book 2 turns to second chances. A single-dad fire chief — a man whose life is duty, schedule, and a child who comes first — gets another shot with the woman who got away. Second-chance romance lives or dies on whether the past feels real, and here the past has a child, a career, and a town's worth of history in it. Expect the emotional stakes to be higher and the tenderness more hard-won: this is a hero who cannot simply sweep anyone off their feet, because his feet are planted where his family needs them. Watching two adults renegotiate an old love with adult honesty is the book's beating heart.
+Book 2 turns to second chances. Grace Barnett is a high-powered Chicago lawyer who does not do small towns or one-night stands — with one exception: a brief, unforgettable fling with a handsome, sad-eyed firefighter two years ago, who vanished without a word. On vacation in Blue Cedar Falls, she walks into the local pancake breakfast and straight into her past.
+
+Fire Chief Liam Callahan's life revolves around his eight-year-old daughter and his job. Since losing his wife he has built walls no one gets through, and feeling again for Grace feels to him like a betrayal. For Grace, trusting the man who already broke her heart feels like a fool's errand. A dangerous mountain rescue forces both of them to confront what is still between them.
+
+Second-chance romance lives or dies on whether the past feels real, and here it carries grief, guilt, a child and a career. Expect the emotional stakes to be the highest in the series and the tenderness hard-won: this is a hero who cannot simply sweep anyone off their feet, because his feet are planted where his family needs them.
 
 ### Book 3: Another standalone HEA in the Falls
 
@@ -77,7 +81,7 @@ The *Love in Blue Cedar Falls* books are available on Amazon in Kindle and paper
 - [Kindle eBook on Amazon.com](https://www.amazon.com/dp/B0FG9DS14Y)
 - [Paperback on Amazon.com](https://www.amazon.com/dp/B0FYXDZBHY)
 
-**Book 2**
+**Book 2 — Feel Again in Blue Cedar Falls**
 - [Kindle eBook on Amazon.com](https://www.amazon.com/dp/B0FYS1ZNX8)
 
 **Book 3**
