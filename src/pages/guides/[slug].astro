@@ -1,6 +1,7 @@
 ---
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import ShareButtons from '../../components/ShareButtons.astro';
 
 export async function getStaticPaths() {
   const guides = await getCollection('guides');
@@ -26,7 +27,9 @@ const schema = {
     <h1>{guide.data.title}</h1>
     <p class="lead">{guide.data.description}</p>
     <p class="small">By Walid Farhani · {date} · {guide.data.readingMinutes} min read · For {guide.data.audience}</p>
+    <ShareButtons title={guide.data.title} url={`https://shelflume-5d1.pages.dev/guides/${guide.id}`} />
     <Content />
+    <ShareButtons title={guide.data.title} url={`https://shelflume-5d1.pages.dev/guides/${guide.id}`} />
     <div class="notice"><strong>How Shelflume works:</strong> our own books are labelled as ours. We do not sell positive verdicts, star ratings, or Amazon reviews. See our <a href="/editorial-policy">editorial policy</a> and <a href="/affiliate-disclosure">affiliate disclosure</a>.</div>
     <p><a href="/guides">← All Shelflume guides</a> · <a href="/book-matchmaker">Try the Book Matchmaker</a></p>
   </article>

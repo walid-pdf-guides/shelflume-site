@@ -1,0 +1,30 @@
+---
+const { title, url } = Astro.props;
+const u = encodeURIComponent(url);
+const t = encodeURIComponent(title);
+const links = [
+  { label: 'Facebook', href: `https://www.facebook.com/sharer/sharer.php?u=${u}` },
+  { label: 'X', href: `https://twitter.com/intent/tweet?url=${u}&text=${t}` },
+  { label: 'Pinterest', href: `https://pinterest.com/pin/create/button/?url=${u}&description=${t}` },
+  { label: 'WhatsApp', href: `https://wa.me/?text=${t}%20${u}` },
+  { label: 'Email', href: `mailto:?subject=${t}&body=${u}` }
+];
+---
+<div class="share" aria-label="Share this article">
+  <strong>Share this guide:</strong>
+  {links.map((l) => <a class="share-btn" href={l.href} target="_blank" rel="noopener">{l.label}</a>)}
+  <button class="share-btn" type="button" data-copy={url}>Copy link</button>
+</div>
+<script>
+  document.querySelectorAll('[data-copy]').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(btn.dataset.copy); btn.textContent = 'Copied ✓'; }
+      catch { btn.textContent = btn.dataset.copy; }
+    });
+  });
+</script>
+<style>
+  .share{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:1.5rem 0}
+  .share-btn{border:1px solid var(--line,#ddd);border-radius:999px;padding:.35rem .9rem;background:var(--card,#fff);color:inherit;text-decoration:none;font-size:.9rem;cursor:pointer}
+  .share-btn:hover{border-color:var(--teal,#0f766e)}
+</style>
