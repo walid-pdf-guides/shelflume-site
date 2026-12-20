@@ -239,6 +239,16 @@ export const ownBookCatalog: OwnBook[] = [
     cover: '/images/covers/sage-and-study-planner.png',
     links: [{ label: 'Paperback (US)', href: 'https://www.amazon.com/dp/B0H8353NWN' }]
   }
+,
+  {
+    title: 'Bloom & Study: Academic Planner for Students',
+    category: 'School & Notebooks',
+    audience: 'Teen students',
+    blurb: 'Undated weekly and monthly planner with class schedule, habit and self-care tracker and weekly mood reflection in soft pastel floral design.',
+    guide: '/guides/bloom-and-study-academic-planner',
+    cover: '/images/covers/bloom-and-study-planner.png',
+    links: [{ label: 'Paperback (US)', href: 'https://www.amazon.com/dp/B0H7C1DHMM' }]
+  }
 ];
 
 export const bookCategories = [...new Set(ownBookCatalog.map((b) => b.category))];
