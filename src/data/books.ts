@@ -249,6 +249,16 @@ export const ownBookCatalog: OwnBook[] = [
     cover: '/images/covers/bloom-and-study-planner.png',
     links: [{ label: 'Paperback (US)', href: 'https://www.amazon.com/dp/B0H7C1DHMM' }]
   }
+,
+  {
+    title: 'Focus & Flow: Daily Planner with Time Slots',
+    category: 'Focus & Productivity',
+    audience: 'Busy professionals and students',
+    blurb: 'Undated daily planner with hourly schedule 6 AM-9 PM, top 3 priorities, to-do list, meal and water trackers and reflection notes.',
+    guide: '/guides/focus-and-flow-daily-planner',
+    cover: '/images/covers/focus-and-flow-planner.png',
+    links: [{ label: 'Paperback (US)', href: 'https://www.amazon.com/dp/B0H73B5JXF' }]
+  }
 ];
 
 export const bookCategories = [...new Set(ownBookCatalog.map((b) => b.category))];
