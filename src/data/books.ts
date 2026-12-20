@@ -156,6 +156,7 @@ export const ownBookCatalog: OwnBook[] = [
     audience: 'Ages 4–8',
     blurb: 'Trace, write and color all 28 Arabic letters with letter forms, first words, numbers 1–20 and fun games. Fully voweled, with Latin pronunciation and English meanings.',
     guide: '/guides/alif-baa-quest-arabic-alphabet-workbook',
+    cover: '/images/covers/alif-baa-quest-book1.png',
     links: [{ label: 'Paperback (US)', href: 'https://www.amazon.com/dp/B0HV5GKMJ3' }]
   },
   {

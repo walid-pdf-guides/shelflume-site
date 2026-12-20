@@ -8,6 +8,8 @@ readingMinutes: 6
 tags: ["Alif Baa Quest", "Arabic alphabet", "workbook", "bilingual books", "our books"]
 ---
 
+![Alif Baa Quest Book 1 cover by Walid Farhani](/images/covers/alif-baa-quest-book1.png)
+
 *Disclosure: this is our own book. Alif Baa Quest is written and published by Walid Farhani, the teacher behind Shelflume, so this page is a guided tour rather than an independent review. The Amazon link below is a direct link to our book, not an affiliate link. We will show you exactly what is inside, who it suits, and who should skip it, so you can judge for yourself.*
 
 Many parents in the US and Canada want their child to learn the Arabic letters, then stall on one honest question: "But I can't read Arabic myself — how would I help?" Alif Baa Quest Book 1 was built around that question. It is a workbook for children ages 4–8 that teaches all 28 Arabic letters through tracing, writing and coloring, with every page fully voweled (tashkeel), the pronunciation written in Latin letters, and the English meaning beside it. A parent who has never read a word of Arabic can still sit beside their child, say the sound out loud, and know whether the answer is right.
