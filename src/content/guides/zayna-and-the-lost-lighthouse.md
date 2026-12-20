@@ -8,6 +8,8 @@ readingMinutes: 6
 tags: ["Zayna's Seven Lights", "picture books", "kindness", "bedtime stories", "our books"]
 ---
 
+![Zayna and the Lost Lighthouse cover by Walid Farhani](/images/covers/zayna-lost-lighthouse.png)
+
 *Disclosure: this is our own book. Zayna's Seven Lights is written and published by Walid Farhani, the teacher behind Shelflume, so this page is a guided tour rather than an independent review. The Amazon link below is a direct link to our book, not an affiliate link. Here is what the story is about, what children take from it, and who it suits best.*
 
 Some picture books shout. *Zayna and the Lost Lighthouse* glows. It is the first book in Zayna's Seven Lights, a seven-book series of gentle stories for children ages 4–8, each one built around a light Zayna discovers — not a lamp or a torch, but a quality like kindness, courage or gratitude that helps her, and the people around her, find their way.

@@ -174,6 +174,7 @@ export const ownBookCatalog: OwnBook[] = [
     audience: 'Ages 4–8',
     blurb: 'The first of seven gentle lighthouse stories about kindness, courage and gratitude, ending with Arabic words to discover together.',
     guide: '/guides/zayna-and-the-lost-lighthouse',
+    cover: '/images/covers/zayna-lost-lighthouse.png',
     links: [{ label: 'Paperback (US)', href: 'https://www.amazon.com/dp/B0HV4QJZQL' }]
   },
   {
