@@ -40,13 +40,15 @@ The series opens with a classic collision: a grumpy contractor whose world is or
 
 ### Book 2: Feel Again in Blue Cedar Falls
 
+![Feel Again in Blue Cedar Falls cover by Walid Farhani](/images/covers/feel-again-blue-cedar-falls.png)
+
 Book 2 turns to second chances. Grace Barnett is a high-powered Chicago lawyer who does not do small towns or one-night stands — with one exception: a brief, unforgettable fling with a handsome, sad-eyed firefighter two years ago, who vanished without a word. On vacation in Blue Cedar Falls, she walks into the local pancake breakfast and straight into her past.
 
 Fire Chief Liam Callahan's life revolves around his eight-year-old daughter and his job. Since losing his wife he has built walls no one gets through, and feeling again for Grace feels to him like a betrayal. For Grace, trusting the man who already broke her heart feels like a fool's errand. A dangerous mountain rescue forces both of them to confront what is still between them.
 
 Second-chance romance lives or dies on whether the past feels real, and here it carries grief, guilt, a child and a career. Expect the emotional stakes to be the highest in the series and the tenderness hard-won: this is a hero who cannot simply sweep anyone off their feet, because his feet are planted where his family needs them.
 
-### Book 3: Another standalone HEA in the Falls
+### Book 3: Home Again in Blue Cedar Falls
 
 Book 3 continues the circle, following another member of the Blue Cedar Falls community into a standalone romance with its own guaranteed happily-ever-after. By this point the town itself is part of the reward: familiar faces from Books 1 and 2 reappear settled into their happiness, Main Street feels mapped, and the new couple's story gains warmth from everything around it. As with the earlier volumes, the focus stays on emotional, character-driven storytelling — two people, a community that refuses to let them hide, and a mountain town that keeps insisting nobody has to heal alone.
 
@@ -86,7 +88,7 @@ The *Love in Blue Cedar Falls* books are available on Amazon in Kindle and paper
 **Book 2 — Feel Again in Blue Cedar Falls**
 - [Kindle eBook on Amazon.com](https://www.amazon.com/dp/B0FYS1ZNX8)
 
-**Book 3**
+**Book 3 — Home Again in Blue Cedar Falls**
 - [Kindle eBook on Amazon.com](https://www.amazon.com/dp/B0GC5GYVYD)
 - [Paperback on Amazon.com](https://www.amazon.com/dp/B0GCBYS4QQ)
 

@@ -94,11 +94,12 @@ export const ownBookCatalog: OwnBook[] = [
     audience: 'Adult readers',
     blurb: 'Chicago lawyer Grace Barnett never forgot the sad-eyed firefighter who vanished two years ago. Fire Chief Liam Callahan, widowed single dad, never expected her to walk into his town — or his pancake breakfast.',
     guide: '/guides/love-in-blue-cedar-falls-series',
+    cover: '/images/covers/feel-again-blue-cedar-falls.png',
     links: [{ label: 'Kindle (US)', href: 'https://www.amazon.com/dp/B0FYS1ZNX8' }]
   },
   {
-    title: 'Love in Blue Cedar Falls · Book 3',
-    series: 'Love in Blue Cedar Falls',
+    title: 'Home Again in Blue Cedar Falls',
+    series: 'Love in Blue Cedar Falls · Book 3',
     category: 'Small-Town Romance',
     audience: 'Adult readers',
     blurb: 'Another standalone steamy romance with a guaranteed happily-ever-after in Blue Cedar Falls.',
