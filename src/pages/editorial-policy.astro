@@ -1,8 +1,9 @@
 ---
+import { getEntry, render } from 'astro:content';
 import SectionPage from '../components/SectionPage.astro';
+const entry = await getEntry('pages', 'editorial-policy');
+const { Content } = await render(entry);
 ---
-<SectionPage title="Editorial Policy" description="How Shelflume chooses, checks, and updates book guides." eyebrow="Shelflume" intro="How Shelflume chooses, checks, and updates book guides." path="/editorial-policy">
-  <section class="prose"><p>We choose books for a defined reader and moment, then check age or genre fit, language, series order, and content notes against publisher or retailer information.</p>
-<p>AI tools may help with research organization and drafting, but a human editor is responsible for what is published. We do not copy publisher descriptions, invent reviews, or present a book as read when it was not.</p>
-<p>Prices and availability change, so we avoid hard-coding them outside retailer pages. Corrections are welcome by email.</p></section>
+<SectionPage title={entry.data.title} description={entry.data.description} eyebrow="Shelflume" intro={entry.data.intro} path="/editorial-policy">
+  <section class="prose"><Content /></section>
 </SectionPage>

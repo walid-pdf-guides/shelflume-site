@@ -26,3 +26,24 @@ collections:
       - { label: Reading minutes, name: readingMinutes, widget: number, value_type: int, min: 1 }
       - { label: Tags, name: tags, widget: list }
       - { label: Body, name: body, widget: markdown }
+  - name: pages
+    label: Pages (About, Contact, Privacy...)
+    folder: src/content/pages
+    create: false
+    fields:
+      - { label: Title, name: title, widget: string }
+      - { label: Description, name: description, widget: text }
+      - { label: Intro, name: intro, widget: text }
+      - { label: Body, name: body, widget: markdown }
+  - name: settings
+    label: Website Settings
+    files:
+      - name: site
+        label: Site name, tagline, logo
+        file: src/data/settings.json
+        fields:
+          - { label: Website name, name: name, widget: string }
+          - { label: Tagline, name: tagline, widget: string }
+          - { label: Description, name: description, widget: text }
+          - { label: Contact email, name: email, widget: string }
+          - { label: Logo symbol, name: logoText, widget: string }

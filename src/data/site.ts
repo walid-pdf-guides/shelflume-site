@@ -1,9 +1,5 @@
-export const site = {
-  name: 'Shelflume',
-  tagline: 'Find the right book for every reader.',
-  description: 'Book guides for parents, teachers, and cozy readers in the US and Canada: children’s and bilingual books, classroom kits, reading tools, and romantic suspense picks.',
-  email: '4walid@gmail.com'
-};
+import settings from './settings.json';
+export const site = settings;
 
 export const ownBooks = [
   {

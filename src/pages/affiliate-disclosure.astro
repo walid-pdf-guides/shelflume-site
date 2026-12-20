@@ -1,8 +1,9 @@
 ---
+import { getEntry, render } from 'astro:content';
 import SectionPage from '../components/SectionPage.astro';
+const entry = await getEntry('pages', 'affiliate-disclosure');
+const { Content } = await render(entry);
 ---
-<SectionPage title="Affiliate Disclosure" description="How Shelflume earns from affiliate links and sponsored author spotlights." eyebrow="Shelflume" intro="How Shelflume earns from affiliate links and sponsored author spotlights." path="/affiliate-disclosure">
-  <section class="prose"><p>As an Amazon Associate, Shelflume earns from qualifying purchases. Some links on Shelflume are affiliate links to Amazon: if you buy through them, we may earn a small commission at no extra cost to you. Articles containing affiliate links say so near the top.</p>
-<p>Our own books are labelled as ours. We earn author royalties when they sell.</p>
-<p>Paid author spotlights, when offered, are labelled Sponsored. Payment never buys a positive verdict, a star rating, or an Amazon review.</p></section>
+<SectionPage title={entry.data.title} description={entry.data.description} eyebrow="Shelflume" intro={entry.data.intro} path="/affiliate-disclosure">
+  <section class="prose"><Content /></section>
 </SectionPage>
