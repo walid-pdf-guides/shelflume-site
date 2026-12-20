@@ -8,6 +8,8 @@ readingMinutes: 6
 tags: ["Blue Cedar Falls", "small-town romance", "reading order", "steamy romance", "our books"]
 ---
 
+![Begin Again in Blue Cedar Falls cover by Walid Farhani](/images/covers/begin-again-blue-cedar-falls.jpg)
+
 *Disclosure: this is our own series, written by Walid Farhani, the author behind Shelflume. We are presenting it here so you can judge it on its premise, tropes, and fit for your reading taste — not as an independent review.*
 
 Some fictional towns exist so that characters can fall in love in them, and Blue Cedar Falls is proudly one of those. A small town in the Colorado mountains — crisp air, pine forests, a Main Street of charming storefronts, and a community tight-knit enough that everybody knows whose truck is parked outside whose house — it is a sanctuary for people who arrive burnt out, wounded, or simply lost, and a place where second chances are the local industry.

@@ -81,6 +81,7 @@ export const ownBookCatalog: OwnBook[] = [
     audience: 'Adult readers',
     blurb: 'A grumpy contractor meets a relentlessly optimistic bookstore owner in a Colorado mountain town built on second chances.',
     guide: '/guides/love-in-blue-cedar-falls-series',
+    cover: '/images/covers/begin-again-blue-cedar-falls.jpg',
     links: [
       { label: 'Kindle (US)', href: 'https://www.amazon.com/dp/B0FG9DS14Y' },
       { label: 'Paperback (US)', href: 'https://www.amazon.com/dp/B0FYXDZBHY' }
