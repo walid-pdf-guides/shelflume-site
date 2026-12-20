@@ -83,6 +83,42 @@ def bilingual():
     lines(c, y, ["Teach a grown-up one Arabic sound.", "Label one object in the room in both languages.", "Ask the story's question in one language, answer in the other."], checkbox=True)
     c.showPage(); c.save()
 
+
+def arabic_tracker():
+    c = canvas.Canvas(str(OUT / "arabic-letter-quest-tracker.pdf"), pagesize=A4)
+    y = header(c, "Arabic Letter Quest Tracker", "Tick each letter three times: say it, write it, find it in a word.")
+    y = section(c, y, "My 15-minute routine")
+    y = lines(c, y, ["Say it (2 min): name + sound + a word I know.", "Watch it (3 min): draw it big, starting from the right.", "Do the page (7 min): colour, trace, copy, hunt.", "Prove it (3 min): write it once or teach a grown-up."], checkbox=True)
+    y = section(c, y - 2*mm, "Letters I have mastered (write the letter, tick the three boxes)")
+    rows=[f"{i}.  ______    say [ ]   write [ ]   find in a word [ ]" for i in range(1,15)]
+    y = lines(c, y, rows, gap=7*mm, size=10)
+    y = section(c, y - 2*mm, "Dot families to watch")
+    lines(c, y, ["Baa / Taa / Thaa - same shape, different dots.", "Jeem / Haa / Khaa - check the dot before you read."])
+    c.showPage(); c.save()
+
+def dinosaur():
+    c = canvas.Canvas(str(OUT / "dinosaur-detective-sheet.pdf"), pagesize=A4)
+    y = header(c, "Dinosaur Detective Sheet", "For curious 5-year-olds: evidence first, roaring second.")
+    y = section(c, y, "Today's dinosaur")
+    y = lines(c, y, ["Name:  ________________________________________", "How to say it:  ________________________________________", "Plant-eater or meat-eater?  ____________________", "My evidence (teeth, claws, body):  ____________________", "As big as:  ________________________________________", "One question scientists still ask:  ____________________"], gap=10*mm)
+    y = section(c, y - 2*mm, "Draw your dinosaur here")
+    c.setStrokeColor(TEAL); c.roundRect(15*mm, y - 62*mm, W - 30*mm, 62*mm, 4*mm, stroke=1, fill=0)
+    y -= 70*mm
+    y = section(c, y, "Detective questions")
+    lines(c, y, ["What would it need to live near our home?", "Which dinosaur would you invite to school? What rules?"], checkbox=True)
+    c.showPage(); c.save()
+
+def bilingual_planner():
+    c = canvas.Canvas(str(OUT / "bilingual-read-aloud-planner.pdf"), pagesize=A4)
+    y = header(c, "Bilingual Read-Aloud Planner", "Protect the home language: best slot, short and joyful, most nights.")
+    y = section(c, y, "Our week")
+    y = lines(c, y, ["Mon - Home-language book:  ____________________", "Tue - Home-language book:  ____________________", "Wed - Child's choice, any language:  ____________________", "Thu - Home-language book:  ____________________", "Fri - Home-language book:  ____________________", "Sat - Library / longer chapter:  ____________________", "Sun - Retell a favourite from the pictures:  ____________________"], gap=9*mm)
+    y = section(c, y - 2*mm, "Two-minute follow-up (tick one each day)")
+    y = lines(c, y, ["Word hunt: find one home-language word together.", "Teach a grown-up the funny word from the book.", "Ask the story question in one language, answer in the other.", "Draw the favourite scene, label one thing in each language."], checkbox=True)
+    y = section(c, y - 2*mm, "Questions that invite talk, not tests")
+    lines(c, y, ['"Which page would you live in?"', '"What happens after the last page?"', '"What would Grandma say about this character?"'])
+    c.showPage(); c.save()
+
 if __name__ == "__main__":
-    bedtime(); kindness(); bilingual()
+    bedtime(); kindness(); bilingual(); arabic_tracker(); dinosaur(); bilingual_planner()
     print("gift PDFs:", sorted(p.name for p in OUT.glob("*.pdf")))
