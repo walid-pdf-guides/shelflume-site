@@ -8,6 +8,8 @@ readingMinutes: 6
 tags: ["Hollow Creek", "romantic suspense", "firefighter romance", "single mother romance", "our books"]
 ---
 
+![Firelight and Lies cover by Walid Farhani](/images/covers/firelight-and-lies.jpg)
+
 *Disclosure: this is our own book, written by Walid Farhani, the author behind Shelflume. We are presenting it here so you can judge it on its premise, tropes, and fit for your reading taste — not as an independent review.*
 
 Every small town has a year it does not talk about. In Hollow Creek, that year is 2015: the festival night Emma Hart disappeared, and a fire nobody ever satisfactorily explained. *Firelight and Lies*, Book 2 of the Hollow Creek series, is the volume where the fire comes back — literally. Someone is setting copycat blazes, and the pattern points at the old one.

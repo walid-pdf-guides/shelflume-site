@@ -41,6 +41,7 @@ export const ownBookCatalog: OwnBook[] = [
     audience: 'Adult readers',
     blurb: 'Fire Captain Ethan Bennett and single mother Hannah Cole face a copycat arsonist — and the unexplained fire of 2015.',
     guide: '/guides/firelight-and-lies-hollow-creek',
+    cover: '/images/covers/firelight-and-lies.jpg',
     links: [
       { label: 'Kindle (US)', href: 'https://www.amazon.com/dp/B0HW31N55F' },
       { label: 'Paperback (US)', href: 'https://www.amazon.com/dp/B0HW8MF4HN' }
