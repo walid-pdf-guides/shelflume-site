@@ -8,6 +8,8 @@ readingMinutes: 6
 tags: ["Rayen's Dino Valley", "dinosaur books", "bedtime stories", "picture books", "our books"]
 ---
 
+![Rayen's Dino Valley Adventures: The Lost Baby Triceratops cover by Walid Farhani](/images/covers/rayen-lost-baby-triceratops.png)
+
 *Disclosure: this is our own book. Rayen's Dino Valley Adventures is written and published by Walid Farhani, the teacher behind Shelflume, so this page is a guided tour rather than an independent review. The Amazon link below is a direct link to our book, not an affiliate link. Here is what happens in the story, what is tucked inside for curious kids, and who it suits best.*
 
 Every dinosaur-loving child has the same bedtime problem: the books exciting enough to hold them are often too exciting to sleep after. Rayen's Dino Valley Adventures was designed to solve exactly that. Each book is a cozy rescue mission — a baby dinosaur needs help, the problem is solved gently, and the story lands calm and sleepy, the way a bedtime book should.

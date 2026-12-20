@@ -165,6 +165,7 @@ export const ownBookCatalog: OwnBook[] = [
     audience: 'Ages 4–8',
     blurb: 'A cozy bedtime dinosaur adventure with 3 real dinosaur facts, a find-the-friend activity and 6 Arabic words to learn.',
     guide: '/guides/rayens-dino-valley-lost-baby-triceratops',
+    cover: '/images/covers/rayen-lost-baby-triceratops.png',
     links: [{ label: 'Paperback (US)', href: 'https://www.amazon.com/dp/B0HV7QCZ1J' }]
   },
   {
