@@ -1,7 +1,7 @@
 import { getCollection } from 'astro:content';
 
 const pages = [
-  '/', '/guides', '/kids-books', '/bilingual-books', '/novels', '/teacher-tools',
+  '/', '/guides', '/kids-books', '/bilingual-books', '/novels', '/teacher-tools','/free-printables',
   '/book-matchmaker', '/our-books', '/authors', '/about', '/contact', '/privacy',
   '/affiliate-disclosure', '/editorial-policy'
 ];

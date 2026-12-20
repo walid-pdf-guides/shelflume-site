@@ -1,0 +1,16 @@
+---
+import SectionPage from '../components/SectionPage.astro';
+import { getCollection } from 'astro:content';
+const guides = (await getCollection('guides')).filter(g => g.data.category === 'Free Printables').sort((a,b)=>b.data.pubDate.valueOf()-a.data.pubDate.valueOf());
+---
+<SectionPage title="Free Printables for Kids, Parents & Teachers" description="Free printable worksheets, coloring pages, mazes and puzzles to download and print at home or in class. No account needed." eyebrow="Free downloads" intro="Useful pages you can print today: tracing, coloring, mazes, puzzles and classroom activities. Free for home and classroom use, no sign-up, no child data collected." path="/free-printables">
+  <section class="grid2">
+    {guides.map(g => (
+      <article class="card">
+        <h3><a href={`/guides/${g.id}`}>{g.data.title}</a></h3>
+        <p>{g.data.description}</p>
+        <p><strong>For:</strong> {g.data.audience}</p>
+      </article>
+    ))}
+  </section>
+</SectionPage>

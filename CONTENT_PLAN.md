@@ -21,3 +21,7 @@ Publishing rhythm: 3 articles per day (changed by Walid 2026-12-19), with free p
 - English is the primary language (US/Canada audience, Walid's books are in English).
 - Translate only the best-performing English articles into French, Spanish, and German — adapted to each market's search terms and book availability, not word-for-word, with hreflang links between versions.
 - The bilingual Arabic–English pillar stays as an English-language topic for families in the US and Canada.
+
+## Free Printables & Educational series (approved by Walid 2026-12-20)
+No book promotion, no Amazon/affiliate links in these articles. Pure value: printable PDF (tracing, coloring, maze, puzzle, writing) or educational article for students/teachers (incl. copy-paste AI prompts). Goal: search/Pinterest traffic, trust, shares.
+Queue ideas: Arabic alphabet tracing/coloring (done 2026-12-20); AI prompts for teachers (done 2026-12-20); dinosaur maze; kindness coloring pages; Arabic numbers tracing; English ABC tracing; word search animals; Ramadan coloring; back-to-school checklist; reading comprehension prompts; math word-problem prompts; classroom reward chart.
