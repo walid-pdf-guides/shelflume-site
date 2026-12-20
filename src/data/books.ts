@@ -229,6 +229,16 @@ export const ownBookCatalog: OwnBook[] = [
     guide: '/guides/composition-notebook-wide-ruled',
     links: [{ label: 'Paperback (US)', href: 'https://www.amazon.com/dp/B0HF1BNMZL' }]
   }
+,
+  {
+    title: 'Sage & Study: Weekly Student Planner',
+    category: 'School & Notebooks',
+    audience: 'High school, college and homeschool students',
+    blurb: 'Undated weekly planner with assignment and exam trackers, reading log, habit tracker, vision board and bucket list in a soft floral design.',
+    guide: '/guides/sage-and-study-weekly-student-planner',
+    cover: '/images/covers/sage-and-study-planner.png',
+    links: [{ label: 'Paperback (US)', href: 'https://www.amazon.com/dp/B0H8353NWN' }]
+  }
 ];
 
 export const bookCategories = [...new Set(ownBookCatalog.map((b) => b.category))];
