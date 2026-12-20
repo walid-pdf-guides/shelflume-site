@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro';
+import { ownBookCatalog, bookCategories } from '../data/books';
+---
+<Base title="Our Books by Walid Farhani" description="Every book by Shelflume creator Walid Farhani: romantic suspense, small-town romance, bilingual kids' books, Arabic workbooks, puzzles, focus and caregiver logs." path="/our-books">
+  <div class="wrap page">
+    <p class="eyebrow">From our shelf</p>
+    <h1>Our Books</h1>
+    <p class="lead">Shelflume is created by teacher and author Walid Farhani. These are our own books, clearly labelled wherever they appear on the site. Buying through these Amazon links earns us author royalties and helps keep Shelflume free.</p>
+    {bookCategories.map((category) => (
+      <section>
+        <h2>{category}</h2>
+        <div class="grid">
+          {ownBookCatalog.filter((b) => b.category === category).map((book) => (
+            <article class="card">
+              {book.series && <p class="eyebrow">{book.series}</p>}
+              <h3>{book.title}</h3>
+              <p class="small">For {book.audience}</p>
+              <p>{book.blurb}</p>
+              <p><a href={book.guide}><strong>Read the Shelflume guide →</strong></a></p>
+              <p class="small">{book.links.map((l, i) => (<>{i > 0 && ' · '}<a href={l.href} rel="noopener">{l.label}</a></>))}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+    ))}
+    <div class="notice"><strong>More on the way:</strong> Hollow Creek Books 3–5, Alif Baa Quest Books 2–3, Rayen's Dino Valley Books 2–7, Zayna's Seven Lights Books 2–7 and our planners join this page as their Amazon links are added.</div>
+  </div>
+</Base>
