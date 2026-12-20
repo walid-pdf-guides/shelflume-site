@@ -120,6 +120,33 @@ export const ownBookCatalog: OwnBook[] = [
     links: []
   },
   {
+    title: 'Aethelgard: The Lumina Bearer',
+    series: 'The Aetherian Chronicles · Book 1',
+    category: 'YA Dystopian Fantasy',
+    audience: 'Young adult readers',
+    blurb: 'Seventeen-year-old scavenger Elara unearths a Lumina Shard and becomes the hunted Lumina Bearer in a world scarred by cataclysm.',
+    guide: '/guides/aethelgard-aetherian-chronicles-series',
+    links: [{ label: 'Paperback (US)', href: 'https://www.amazon.com/dp/B0H4RNKXZ4' }]
+  },
+  {
+    title: 'Aethelgard: Shadow of the Nexus',
+    series: 'The Aetherian Chronicles · Book 2',
+    category: 'YA Dystopian Fantasy',
+    audience: 'Young adult readers',
+    blurb: 'Elara, Kaelen and a redeemed Valerius Thorne sail to the Shattered Isles to confront Malakor and the Void Walkers.',
+    guide: '/guides/aethelgard-aetherian-chronicles-series',
+    links: [{ label: 'Paperback (US)', href: 'https://www.amazon.com/dp/B0H4YY2K6F' }]
+  },
+  {
+    title: 'Aethelgard: The Legacy of the Stars',
+    series: 'The Aetherian Chronicles · Book 3',
+    category: 'YA Dystopian Fantasy',
+    audience: 'Young adult readers',
+    blurb: 'The third volume of The Aetherian Chronicles: light, shadow and the price of every secret.',
+    guide: '/guides/aethelgard-aetherian-chronicles-series',
+    links: [{ label: 'Paperback (US)', href: 'https://www.amazon.com/dp/B0H6VLZPBN' }]
+  },
+  {
     title: 'Alif Baa Quest: Arabic Alphabet Workbook for Kids',
     series: 'Alif Baa Quest · Book 1',
     category: 'Bilingual & Arabic Learning',
