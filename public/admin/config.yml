@@ -1,0 +1,28 @@
+backend:
+  name: github
+  repo: walid-pdf-guides/shelflume-site
+  branch: main
+  base_url: https://shelflume-5d1.pages.dev
+  auth_endpoint: oauth
+site_url: https://shelflume-5d1.pages.dev
+display_url: https://shelflume-5d1.pages.dev
+media_folder: public/images/uploads
+public_folder: /images/uploads
+collections:
+  - name: guides
+    label: Articles (Guides)
+    folder: src/content/guides
+    create: true
+    slug: '{{slug}}'
+    fields:
+      - { label: Title, name: title, widget: string }
+      - { label: Description (150-160 chars), name: description, widget: text }
+      - { label: Publish date, name: pubDate, widget: datetime, format: 'YYYY-MM-DD', date_format: 'YYYY-MM-DD', time_format: false }
+      - label: Category
+        name: category
+        widget: select
+        options: ["Kids' Books", 'Bilingual', 'Novels', 'Teacher Tools', 'Our Books']
+      - { label: Audience, name: audience, widget: string }
+      - { label: Reading minutes, name: readingMinutes, widget: number, value_type: int, min: 1 }
+      - { label: Tags, name: tags, widget: list }
+      - { label: Body, name: body, widget: markdown }
