@@ -8,6 +8,8 @@ readingMinutes: 6
 tags: ["Hollow Creek", "romantic suspense", "small-town romance", "bookshop romance", "our books"]
 ---
 
+![Secrets Beneath Hollow Creek cover by Walid Farhani](/images/covers/secrets-beneath-hollow-creek.jpg)
+
 *Disclosure: this is our own book, written by Walid Farhani, the author behind Shelflume. We are presenting it here so you can judge it on its premise, tropes, and fit for your reading taste — not as an independent review.*
 
 Some small towns keep their secrets in a courthouse file. Hollow Creek keeps its biggest one in a story everyone agreed to repeat: Emma Hart ran away on festival night, eleven years ago, and that was the end of it. *Secrets Beneath Hollow Creek* begins when one woman comes home and stops repeating the story.

@@ -13,6 +13,7 @@ import { ownBookCatalog, bookCategories } from '../data/books';
         <div class="grid">
           {ownBookCatalog.filter((b) => b.category === category).map((book) => (
             <article class="card">
+              {book.cover && <img src={book.cover} alt={`${book.title} cover`} style="width:100%;max-width:220px;border-radius:8px" loading="lazy" />}
               {book.series && <p class="eyebrow">{book.series}</p>}
               <h3>{book.title}</h3>
               <p class="small">For {book.audience}</p>

@@ -8,6 +8,7 @@ export interface OwnBook {
   audience: string;
   blurb: string;
   guide: string; // Shelflume article slug
+  cover?: string;
   links: { label: string; href: string }[];
 }
 
@@ -19,6 +20,7 @@ export const ownBookCatalog: OwnBook[] = [
     audience: 'Adult readers',
     blurb: 'Bookseller June Callahan comes home to sell her grandmother\u2019s bookshop and finds a cedar box of unsent letters. Sheriff Cole Bennett has carried the night Emma Hart vanished for eleven years.',
     guide: '/guides/secrets-beneath-hollow-creek',
+    cover: '/images/covers/secrets-beneath-hollow-creek.jpg',
     links: [
       { label: 'Kindle (US)', href: 'https://www.amazon.com/dp/B0HTKDX65X' },
       { label: 'Paperback (US)', href: 'https://www.amazon.com/dp/B0HTF9WZ8M' },
