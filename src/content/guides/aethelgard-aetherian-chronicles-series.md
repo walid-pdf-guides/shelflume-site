@@ -40,6 +40,8 @@ At 98 pages, Shadow of the Nexus is where the series turns inward. The first boo
 
 ## Book 3: Aethelgard — The Legacy of the Stars
 
+![Aethelgard: The Legacy of the Stars cover by Walid Farhani](/images/covers/aethelgard-legacy-stars.png)
+
 The third volume, at 109 pages, is the longest of the three and carries the series' story forward from the confrontation with Malakor and the Void. We will not spoil its turns here. What we can say honestly is how to approach it: read it as the payoff volume, the one where the questions the first two books raised — about the Sundering, about what the Enforcers were really protecting, and about who Elara is becoming — come due. If Books 1 and 2 hooked you, Book 3 is where the legacy in its title gets claimed.
 
 ## Reading order

@@ -144,8 +144,9 @@ export const ownBookCatalog: OwnBook[] = [
     series: 'The Aetherian Chronicles · Book 3',
     category: 'YA Dystopian Fantasy',
     audience: 'Young adult readers',
-    blurb: 'The third volume of The Aetherian Chronicles: light, shadow and the price of every secret.',
+    blurb: 'Elara, now the Lumina Bridge, guides Kaelen, Finn, Lyra and Valerius against the Shadow Guardians in the trilogy finale.',
     guide: '/guides/aethelgard-aetherian-chronicles-series',
+    cover: '/images/covers/aethelgard-legacy-stars.png',
     links: [{ label: 'Paperback (US)', href: 'https://www.amazon.com/dp/B0H6VLZPBN' }]
   },
   {
