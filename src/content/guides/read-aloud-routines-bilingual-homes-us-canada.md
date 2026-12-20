@@ -8,6 +8,8 @@ readingMinutes: 7
 tags: ["bilingual families", "read aloud", "home language", "routines"]
 ---
 
+*Disclosure: As an Amazon Associate, Shelflume earns from qualifying purchases made through links in this article, at no extra cost to you.*
+
 In a bilingual home in the US or Canada, story time carries extra weight. School, friends, screens, and the street all speak English — or French, in much of Canada. The home language may have exactly one reliable daily appointment: the fifteen minutes when a parent opens a book. That is not a reason for guilt. It is a reason to design those fifteen minutes well.
 
 The research on bilingual families points to a simple, encouraging truth: children learn the languages they hear a lot, from real people, in meaningful conversation. No single family rule guarantees success. What matters is how much rich input each language actually gets, and whether the child has real reasons to use it. A read-aloud routine is the easiest way to protect both — if it stays joyful enough to survive tired evenings.
@@ -94,7 +96,18 @@ And if a season collapses — a new baby, a move, illness — restart small. One
 
 ## From our shelf, labelled as ours
 
-Our own *Zayna's Seven Lights* picture books are English stories about kindness and courage that end with Arabic words to discover together — a gentle bridge for children who hear Arabic at home and read English at school. We label them as ours wherever they appear. Pair them with full home-language stories from your library so the bridge leads somewhere. More starting points are on our [bilingual books page](/bilingual-books).
+Our own [*Zayna's Seven Lights*](/guides/zayna-and-the-lost-lighthouse) picture books are English stories about kindness and courage that end with Arabic words to discover together — a gentle bridge for children who hear Arabic at home and read English at school. We label them as ours wherever they appear. Pair them with full home-language stories from your library so the bridge leads somewhere. More starting points are on our [bilingual books page](/bilingual-books).
+
+## Find these books on Amazon
+
+Home-language and translated picture books from other authors that suit the routine above:
+
+- [Tomorrow by Nadine Kaadan](https://www.amazon.com/s?k=Tomorrow+Nadine+Kaadan&tag=barchanet07-20)
+- [Watermelon Madness by Taghreed Najjar](https://www.amazon.com/s?k=Watermelon+Madness+Taghreed+Najjar&tag=barchanet07-20)
+- [The Ghoul by Taghreed Najjar](https://www.amazon.com/s?k=The+Ghoul+Taghreed+Najjar&tag=barchanet07-20)
+- [Alya and the Three Cats by Amina Hachimi Alaoui](https://www.amazon.com/s?k=Alya+and+the+Three+Cats+Amina+Hachimi+Alaoui&tag=barchanet07-20)
+- [Nour's Escape by Abir Ali](https://www.amazon.com/s?k=Nour%27s+Escape+Abir+Ali&tag=barchanet07-20)
+- [Arabic Folktales for Children by Hadil Ghoneim](https://www.amazon.com/s?k=Arabic+Folktales+for+Children+Hadil+Ghoneim&tag=barchanet07-20)
 
 ## 🎁 Free printable gift
 

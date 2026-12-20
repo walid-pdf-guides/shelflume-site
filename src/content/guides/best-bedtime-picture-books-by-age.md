@@ -8,6 +8,8 @@ readingMinutes: 7
 tags: ["bedtime stories", "picture books", "read aloud"]
 ---
 
+*Disclosure: As an Amazon Associate, Shelflume earns from qualifying purchases made through links in this article, at no extra cost to you.*
+
 A good bedtime book does two jobs at once: it gives a child a story worth staying awake for, and it quietly lowers the energy in the room. The trick is that what works at age two rarely works at age six. Toddlers need rhythm, repetition, and a clear signal that the day is ending. Four-year-olds want a small problem they can recognize — a worry, a stall, a favorite truck that has to rest. Six-year-olds can handle atmosphere, longer sentences, and a question that stays with them after the lights go out.
 
 Below are three proven bedtime picture books for each age, chosen for how they behave at the end of a long day: short enough to finish, calm enough to close, and interesting enough that nobody begs to skip pages. Still deciding what your child needs tonight? Our [Book Matchmaker](/book-matchmaker) narrows it down by mood and time, and [Teacher Tools](/teacher-tools) has discussion-question ideas to borrow for home.
@@ -114,6 +116,18 @@ They can overlap, but it helps to keep a few titles that only come out at night.
 ## Closing
 
 You do not need a shelf of perfect books; you need a handful your child trusts, matched to the age they are right now. Start with one title from your child's age group above, read it three nights in a row, and watch whether the room gets quieter. That is the real test of a bedtime book — not whether it wins awards, but whether the last page feels like an ending everyone is ready for.
+
+## Find these books on Amazon
+
+- [Goodnight Moon by Margaret Wise Brown](https://www.amazon.com/s?k=Goodnight+Moon+Margaret+Wise+Brown&tag=barchanet07-20)
+- [The Going to Bed Book by Sandra Boynton](https://www.amazon.com/s?k=The+Going+to+Bed+Book+Sandra+Boynton&tag=barchanet07-20)
+- [Guess How Much I Love You by Sam McBratney](https://www.amazon.com/s?k=Guess+How+Much+I+Love+You+Sam+McBratney&tag=barchanet07-20)
+- [Llama Llama Red Pajama by Anna Dewdney](https://www.amazon.com/s?k=Llama+Llama+Red+Pajama+Anna+Dewdney&tag=barchanet07-20)
+- [How Do Dinosaurs Say Good Night? by Jane Yolen](https://www.amazon.com/s?k=How+Do+Dinosaurs+Say+Good+Night%3F+Jane+Yolen&tag=barchanet07-20)
+- [Goodnight, Goodnight, Construction Site by Sherri Duskey Rinker](https://www.amazon.com/s?k=Goodnight%2C+Goodnight%2C+Construction+Site+Sherri+Duskey+Rinker&tag=barchanet07-20)
+- [Owl Moon by Jane Yolen](https://www.amazon.com/s?k=Owl+Moon+Jane+Yolen&tag=barchanet07-20)
+- [Stellaluna by Janell Cannon](https://www.amazon.com/s?k=Stellaluna+Janell+Cannon&tag=barchanet07-20)
+- [Interrupting Chicken by David Ezra Stein](https://www.amazon.com/s?k=Interrupting+Chicken+David+Ezra+Stein&tag=barchanet07-20)
 
 ## 🎁 Free printable gift
 

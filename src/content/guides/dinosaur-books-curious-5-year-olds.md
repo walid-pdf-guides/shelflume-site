@@ -8,6 +8,8 @@ readingMinutes: 7
 tags: ["dinosaurs", "picture books", "ages 5", "read aloud"]
 ---
 
+*Disclosure: As an Amazon Associate, Shelflume earns from qualifying purchases made through links in this article, at no extra cost to you.*
+
 Five is the dinosaur age. A child who cannot yet tie every shoelace can correct your pronunciation of *Parasaurolophus*, explain that a T. rex had tiny arms, and ask whether the dinosaur outside the window — the one that is definitely a tree — was a plant-eater. The right dinosaur book feeds that confidence without burying it under facts meant for a ten-year-old.
 
 The best shelf for a curious five-year-old is not one giant encyclopedia. It is a small team: a funny story for bedtime, a first fact book for daytime questions, a gentle book for children who love dinosaurs but not being scared, and a first chapter book waiting for the moment picture books start to feel short. Here is how to build that team, with real titles that earn their place.
@@ -78,11 +80,19 @@ The last question is the most important. It teaches that books are not the end o
 
 ## From our shelf, labelled as ours
 
-Our own *Rayen's Dino Valley Adventures* is a new dinosaur adventure series built for curious young readers who love big creatures, brave choices, and read-aloud fun. We label it as ours wherever it appears. It belongs on the story side of the shelf, beside Danny and Penelope — pair it with a fact book so imagination and evidence grow together. See more on our [kids' books page](/kids-books).
+Our own [*Rayen's Dino Valley Adventures*](/guides/rayens-dino-valley-lost-baby-triceratops) is a new dinosaur adventure series built for curious young readers who love big creatures, brave choices, and read-aloud fun. We label it as ours wherever it appears. It belongs on the story side of the shelf, beside Danny and Penelope — pair it with a fact book so imagination and evidence grow together. See more on our [kids' books page](/kids-books).
 
 ## Building the shelf in one trip
 
 If you are starting from zero, buy or borrow in this order: one bedtime story (*How Do Dinosaurs Say Good Night?*), one first fact book (*Little Kids First Big Book of Dinosaurs*), and one gentle or feelings story (*Danny and the Dinosaur* or *We Don't Eat Our Classmates*). Add *Dinosaurs Before Dark* when your child starts asking for longer stories. That is a complete dinosaur shelf for a five-year-old — funny, factual, kind, and ready to grow.
+
+## Find these books on Amazon
+
+- [How Do Dinosaurs Say Good Night? by Jane Yolen](https://www.amazon.com/s?k=How+Do+Dinosaurs+Say+Good+Night%3F+Jane+Yolen&tag=barchanet07-20)
+- [National Geographic Little Kids First Big Book of Dinosaurs by Catherine D. Hughes](https://www.amazon.com/s?k=National+Geographic+Little+Kids+First+Big+Book+of+Dinosaurs+Catherine+D.+Hughes&tag=barchanet07-20)
+- [Danny and the Dinosaur by Syd Hoff](https://www.amazon.com/s?k=Danny+and+the+Dinosaur+Syd+Hoff&tag=barchanet07-20)
+- [We Don't Eat Our Classmates by Ryan T. Higgins](https://www.amazon.com/s?k=We+Don%27t+Eat+Our+Classmates+Ryan+T.+Higgins&tag=barchanet07-20)
+- [Dinosaurs Before Dark by Mary Pope Osborne](https://www.amazon.com/s?k=Dinosaurs+Before+Dark+Mary+Pope+Osborne&tag=barchanet07-20)
 
 ## 🎁 Free printable gift
 

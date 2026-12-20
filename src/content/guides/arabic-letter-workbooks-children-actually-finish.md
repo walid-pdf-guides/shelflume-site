@@ -8,6 +8,8 @@ readingMinutes: 7
 tags: ["Arabic alphabet", "workbooks", "bilingual books", "handwriting"]
 ---
 
+*Disclosure: As an Amazon Associate, Shelflume earns from qualifying purchases made through links in this article, at no extra cost to you.*
+
 Most Arabic workbooks do not fail because the letters are too hard. They fail because page four asks for too much, page five looks exactly like page four, and nobody can tell whether the child is getting better. A workbook children actually finish has a different shape: small wins, visible progress, and practice that changes just enough to stay interesting.
 
 If you are shopping in the US or Canada for a child who hears Arabic at home, learns it at weekend school, or is meeting it for the first time, use the checks below before you judge a cover. They matter more than page count. A short book completed with pride teaches more than a giant bundle abandoned in a drawer.
@@ -101,7 +103,7 @@ Finally, check the language of the instructions. If neither you nor the child's 
 
 ## From our shelf, labelled as ours
 
-Our own *Alif Baa Quest* workbooks were built around the idea in this article's title: Arabic letters as a quest children can actually finish, with tracing, sounds, and first words in small steps. We label them as ours wherever they appear, and they are one option among many. Judge them — and every other workbook — by the same tests: direction cues, letter shapes, dot practice, sensible tracing load, and review that brings letters back before they are forgotten.
+Our own [*Alif Baa Quest*](/guides/alif-baa-quest-arabic-alphabet-workbook) workbooks were built around the idea in this article's title: Arabic letters as a quest children can actually finish, with tracing, sounds, and first words in small steps. We label them as ours wherever they appear, and they are one option among many. Judge them — and every other workbook — by the same tests: direction cues, letter shapes, dot practice, sensible tracing load, and review that brings letters back before they are forgotten.
 
 Pair workbook time with stories, not instead of them. A letter learned on Tuesday becomes real when a child spots it in a picture book on Wednesday. For that side of the shelf, see our [bilingual books page](/bilingual-books) and the [read-aloud routines for bilingual homes](/guides/read-aloud-routines-bilingual-homes-us-canada).
 
@@ -115,6 +117,16 @@ Pair workbook time with stories, not instead of them. A letter learned on Tuesda
 - [ ] Review pages bring earlier letters back
 - [ ] I can pronounce the sounds and understand the instructions
 - [ ] My child can see how far they have come — and what finishing looks like
+
+## Find these books on Amazon
+
+Workbooks from other publishers to compare against the checklist above:
+
+- [My Arabic Alphabet Tracing Book by Dikr Books](https://www.amazon.com/s?k=My+Arabic+Alphabet+Tracing+Book+Dikr+Books&tag=barchanet07-20)
+- [Arabic Writing Alphabet Workbook by Isaac Design](https://www.amazon.com/s?k=Arabic+Writing+Alphabet+Workbook+Isaac+Design&tag=barchanet07-20)
+- [Learn to Write Arabic by Duna Murad](https://www.amazon.com/s?k=Learn+to+Write+Arabic+Duna+Murad&tag=barchanet07-20)
+- [Arabic Alphabet for Kids and Beginners by Wisconsin Oliver Madi](https://www.amazon.com/s?k=Arabic+Alphabet+for+Kids+and+Beginners+Wisconsin+Oliver+Madi&tag=barchanet07-20)
+- [Alif Baa Tracing and Practice by Reem Djawad](https://www.amazon.com/s?k=Alif+Baa+Tracing+and+Practice+Reem+Djawad&tag=barchanet07-20)
 
 ## 🎁 Free printable gift
 

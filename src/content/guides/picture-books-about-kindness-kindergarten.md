@@ -8,6 +8,8 @@ readingMinutes: 8
 tags: ["kindness", "kindergarten", "classroom activities"]
 ---
 
+*Disclosure: As an Amazon Associate, Shelflume earns from qualifying purchases made through links in this article, at no extra cost to you.*
+
 Every kindergarten teacher knows the moment. Someone is crying by the cubbies, someone else is guarding the good markers, and a third child announces, to no one in particular, that nobody will play with them. You can say "be kind" — and you probably will, several times before lunch — but the phrase alone rarely tells a five-year-old what to actually do with their hands, their voice, or their next thirty seconds.
 
 A good picture book slows that moment down. It lets children watch a character notice someone, hesitate, or try something small, from the safe distance of the rug. The seven books below, chosen for kindergarten classrooms and living rooms in the US and Canada, each turn kindness into a copyable action: inviting, listening, noticing, repairing. For each you will find the kindness moment, a read-aloud time, one discussion question, and a ten-minute activity needing little more than paper and crayons.
@@ -90,7 +92,7 @@ Be suspicious of books where kindness is only a slogan, where the "mean" charact
 
 **10-minute activity:** Ripple drawing. Drop a pebble in a bowl of water and watch the rings, then have children draw concentric circles and write or dictate one kind action in the centre and who it might reach in the outer rings.
 
-From our own shelf: *Zayna's Seven Lights* by Walid Farhani — our own book, clearly labelled — offers seven gentle stories about kindness, courage, and gratitude, a calm closing read after the discussion-heavy titles above.
+From our own shelf: [*Zayna's Seven Lights*](/guides/zayna-and-the-lost-lighthouse) by Walid Farhani — our own book, clearly labelled — offers seven gentle stories about kindness, courage, and gratitude, a calm closing read after the discussion-heavy titles above.
 
 ## A one-week kindness mini-plan
 
@@ -124,6 +126,16 @@ Try the wordless and unresolved titles first — *I Walk with Vanessa* and *Each
 ## Closing
 
 Kindness at five is not a poster; it is moves a child can make with hands, words, and time. Read one book slowly, ask one real question, then watch for the moment a child tries the move themselves. That moment, noticed and named, is the curriculum.
+
+## Find these books on Amazon
+
+- [Be Kind by Pat Zietlow Miller](https://www.amazon.com/s?k=Be+Kind+Pat+Zietlow+Miller&tag=barchanet07-20)
+- [The Invisible Boy by Trudy Ludwig](https://www.amazon.com/s?k=The+Invisible+Boy+Trudy+Ludwig&tag=barchanet07-20)
+- [Have You Filled a Bucket Today? by Carol McCloud](https://www.amazon.com/s?k=Have+You+Filled+a+Bucket+Today%3F+Carol+McCloud&tag=barchanet07-20)
+- [The Rabbit Listened by Cori Doerrfeld](https://www.amazon.com/s?k=The+Rabbit+Listened+Cori+Doerrfeld&tag=barchanet07-20)
+- [I Walk with Vanessa by Kerascoët](https://www.amazon.com/s?k=I+Walk+with+Vanessa+Kerasco%C3%ABt&tag=barchanet07-20)
+- [Last Stop on Market Street by Matt de la Peña](https://www.amazon.com/s?k=Last+Stop+on+Market+Street+Matt+de+la+Pe%C3%B1a&tag=barchanet07-20)
+- [Each Kindness by Jacqueline Woodson](https://www.amazon.com/s?k=Each+Kindness+Jacqueline+Woodson&tag=barchanet07-20)
 
 ## 🎁 Free printable gift
 

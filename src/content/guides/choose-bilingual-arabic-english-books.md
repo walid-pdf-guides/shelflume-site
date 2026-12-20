@@ -8,6 +8,8 @@ readingMinutes: 7
 tags: ["bilingual books", "Arabic", "read aloud", "dual language"]
 ---
 
+*Disclosure: As an Amazon Associate, Shelflume earns from qualifying purchases made through links in this article, at no extra cost to you.*
+
 The best bilingual book is not the one with the most Arabic on the cover. It is the one your child asks for again tomorrow — and the one you can read aloud without turning story time into homework.
 
 Families in the US and Canada raising Arabic-speaking or bilingual children face a specific shelf problem: plenty of Arabic workbooks, plenty of English picture books, and a much smaller middle where both languages live comfortably on the same page. This guide is the checklist we use at Shelflume before recommending any bilingual title.
@@ -71,7 +73,7 @@ Our [Teacher Tools](/teacher-tools) page has discussion questions and a printabl
 
 ## From our shelf, labelled as ours
 
-Two of our own books sit in this space, and we label them as ours wherever they appear. *Zayna's Seven Lights* is a series of gentle English picture books about kindness and courage, each ending with Arabic words to discover together — the "first exposure" job. *Alif Baa Quest* is the workbook job: Arabic letters as a quest children can actually finish. Neither replaces the wider shelf; both are built to the checklist above.
+Two of our own books sit in this space, and we label them as ours wherever they appear. [*Zayna's Seven Lights*](/guides/zayna-and-the-lost-lighthouse) is a series of gentle English picture books about kindness and courage, each ending with Arabic words to discover together — the "first exposure" job. [*Alif Baa Quest*](/guides/alif-baa-quest-arabic-alphabet-workbook) is the workbook job: Arabic letters as a quest children can actually finish. Neither replaces the wider shelf; both are built to the checklist above.
 
 ## Quick checklist before you buy
 
@@ -95,6 +97,17 @@ Research on bilingual development consistently finds that children can learn two
 
 **We don't read Arabic ourselves. Can we still use these books?**
 Yes — choose designs with transliteration as a helper, lean on the pictures, and let your child become the family expert on the Arabic words. Many heritage families start exactly there.
+
+## Find these books on Amazon
+
+Bilingual and Arabic–English titles from other publishers to run through the checklist above:
+
+- [Arabic Folktales for Children by Hadil Ghoneim](https://www.amazon.com/s?k=Arabic+Folktales+for+Children+Hadil+Ghoneim&tag=barchanet07-20)
+- [The Very Hungry Caterpillar by Eric Carle](https://www.amazon.com/s?k=The+Very+Hungry+Caterpillar+Eric+Carle+Arabic+English+bilingual&tag=barchanet07-20)
+- [We're Going on a Bear Hunt by Michael Rosen](https://www.amazon.com/s?k=We%27re+Going+on+a+Bear+Hunt+Michael+Rosen+Arabic+English+bilingual&tag=barchanet07-20)
+- [The Rainbow Fish by Marcus Pfister](https://www.amazon.com/s?k=The+Rainbow+Fish+Marcus+Pfister+Arabic+English+bilingual&tag=barchanet07-20)
+- [Wheels on the Bus by Stella Blackstone](https://www.amazon.com/s?k=Wheels+on+the+Bus+Stella+Blackstone+Arabic+English+bilingual&tag=barchanet07-20)
+- [Whatever Comes Tomorrow by Rebecca Gardyn Levington](https://www.amazon.com/s?k=Whatever+Comes+Tomorrow+Rebecca+Gardyn+Levington+Arabic+English+bilingual&tag=barchanet07-20)
 
 ## 🎁 Free printable gift
 
