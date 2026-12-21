@@ -119,6 +119,41 @@ def bilingual_planner():
     lines(c, y, ['"Which page would you live in?"', '"What happens after the last page?"', '"What would Grandma say about this character?"'])
     c.showPage(); c.save()
 
+
+def romantic_tracker():
+    c = canvas.Canvas(str(OUT / "romantic-suspense-series-tracker.pdf"), pagesize=A4)
+    y = header(c, "Romantic Suspense Series Tracker", "One line per book: couple, case, verdict. Binge without the blur.")
+    y = section(c, y, "Series I am reading:  ______________________________")
+    rows=[f"{i}. Couple: ______________  Case: ______________  Verdict: __________" for i in range(1,11)]
+    y = lines(c, y, rows, gap=9*mm, size=10)
+    y = section(c, y - 2*mm, "My binge rules")
+    lines(c, y, ["Commit to three books before judging a series.", "Alternate heavy and light.", "Stop at a natural seam: a wedding, a closed case, a trilogy end."], checkbox=True)
+    c.showPage(); c.save()
+
+def clean_checklist():
+    c = canvas.Canvas(str(OUT / "clean-suspense-reading-checklist.pdf"), pagesize=A4)
+    y = header(c, "Clean Suspense Reading Checklist", "Note the register once, recommend confidently forever.")
+    y = section(c, y, "For each book, note...")
+    rows=[f"{i}. Title: __________________  Romance: closed-door [ ]  Faith: none/light/central  Danger: gentle/tense/dark" for i in range(1,8)]
+    y = lines(c, y, rows, gap=11*mm, size=9)
+    y = section(c, y - 2*mm, "Before I start a new author")
+    lines(c, y, ["Cover copy says sweet / closed door / inspirational?", "First pages match the register I want?", "Violence level checked separately from romance level?"], checkbox=True)
+    c.showPage(); c.save()
+
+def librarian_tracker():
+    c = canvas.Canvas(str(OUT / "librarian-detective-series-tracker.pdf"), pagesize=A4)
+    y = header(c, "Librarian Detective Series Tracker", "Five bookish towns, never blurred together.")
+    y = section(c, y, "Series on my shelf")
+    rows=["Library Lover's (McKinlay) - Lindsey Norris, Briar Creek - I am on book: ____",
+          "Aurora Teagarden (Harris) - Roe, Lawrenceton - I am on book: ____",
+          "Cat in the Stacks (James) - Charlie + Diesel, Athena - I am on book: ____",
+          "Magical Cats (Kelly) - Kathleen, Minnesota - I am on book: ____",
+          "Lighthouse Library (Gates) - Lucy, Outer Banks - I am on book: ____"]
+    y = lines(c, y, rows, gap=11*mm, size=10)
+    y = section(c, y - 2*mm, "Clues I spotted before the sleuth")
+    lines(c, y, [f"{i}.  ________________________________________" for i in range(1,6)], gap=9*mm)
+    c.showPage(); c.save()
+
 if __name__ == "__main__":
-    bedtime(); kindness(); bilingual(); arabic_tracker(); dinosaur(); bilingual_planner()
+    bedtime(); kindness(); bilingual(); arabic_tracker(); dinosaur(); bilingual_planner(); romantic_tracker(); clean_checklist(); librarian_tracker()
     print("gift PDFs:", sorted(p.name for p in OUT.glob("*.pdf")))
