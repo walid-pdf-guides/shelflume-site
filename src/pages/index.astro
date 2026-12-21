@@ -1,6 +1,23 @@
 ---
+import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import { ownBooks } from '../data/site';
+
+// Featured guides foreground kids, bilingual, and teacher content (mostly other
+// authors' books and educational guides) so the homepage leads with independent
+// recommendations, not our own catalogue.
+const featuredSlugs = [
+  'best-bedtime-picture-books-by-age',
+  'picture-books-about-kindness-kindergarten',
+  'choose-bilingual-arabic-english-books',
+  'read-aloud-routines-bilingual-homes-us-canada',
+  'ai-prompts-teachers-lesson-plans-worksheets',
+  'dinosaur-books-curious-5-year-olds'
+];
+const allGuides = await getCollection('guides');
+const featuredGuides = featuredSlugs
+  .map((slug) => allGuides.find((g) => g.id === slug))
+  .filter(Boolean);
 ---
 <Base path="/">
   <div class="wrap hero">
@@ -16,7 +33,7 @@ import { ownBooks } from '../data/site';
     <aside class="shelf" aria-label="Shelflume bookshelf illustration">
       <p class="eyebrow" style="color:#f4c95d">The Shelflume shelf</p>
       <h3>One shelf. Four reading paths.</h3>
-      <div class="books"><div class="book b1">Kids</div><div class="book b2">Bilingual</div><div class="book b3">Novels</div><div class="book b4">Classroom</div><div class="book b5">Tools</div></div>
+      <div class="books"><div class="book b1">Kids</div><div class="book b2">Bilingual</div><div class="book b3">Classroom</div><div class="book b4">Novels</div><div class="book b5">Tools</div></div>
       <p>Start with the reader, not the algorithm.</p>
     </aside>
   </div>
@@ -27,8 +44,27 @@ import { ownBooks } from '../data/site';
     <div class="grid">
       <article class="card"><span class="pill">Ages 0–12</span><h3>Kids’ Books</h3><p>Picture books and early chapter books matched by age, theme, read-aloud time, and the conversation you want to have after the last page.</p><a href="/kids-books">Browse kids’ guides →</a></article>
       <article class="card"><span class="pill">Arabic + English</span><h3>Bilingual Reading</h3><p>Books and workbooks for families raising Arabic-speaking or bilingual children in the US and Canada, with practical ways to use both languages at home.</p><a href="/bilingual-books">Browse bilingual guides →</a></article>
-      <article class="card"><span class="pill">Adult fiction</span><h3>Cozy Novels</h3><p>Romantic suspense and cozy mystery picks with series order, content notes, mood, pacing, and “read this if you loved…” paths.</p><a href="/novels">Browse novel guides →</a></article>
+      <article class="card"><span class="pill">For classrooms</span><h3>Teacher Tools</h3><p>Discussion questions, reading logs, free printables, and ready-to-use prompts that save preparation time in real classrooms.</p><a href="/teacher-tools">Browse teacher tools →</a></article>
     </div>
+    <p style="margin-top:18px">Reading for yourself? Our <a href="/novels">cozy novels corner</a> covers romantic suspense and cozy mystery picks with series order, content notes, and mood.</p>
+  </section>
+
+  <section class="wrap">
+    <p class="eyebrow">Featured guides</p>
+    <h2>Start with a guide readers actually use</h2>
+    <p class="lead">Independent recommendations and practical how-tos, chosen for the reader in front of you — not for an algorithm.</p>
+    <div class="grid">
+      {featuredGuides.map((guide) => (
+        <article class="card">
+          <span class="pill">{guide.data.category}</span>
+          <h3>{guide.data.title}</h3>
+          <p>{guide.data.description}</p>
+          <p class="small">{guide.data.readingMinutes} min read · For {guide.data.audience}</p>
+          <a href={`/guides/${guide.id}`}>Read the guide →</a>
+        </article>
+      ))}
+    </div>
+    <p style="margin-top:18px"><a href="/guides">Browse all Shelflume guides →</a></p>
   </section>
 
   <section class="wrap">

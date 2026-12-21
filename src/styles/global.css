@@ -16,3 +16,12 @@ footer{margin-top:50px;background:#12324a;color:#dbeafe;padding:42px 0}footer a{
 @media print{header.site,footer,.actions{display:none}body{background:white}.card{box-shadow:none}}
 
 .prose table{border-collapse:collapse;width:100%;margin:18px 0}.prose th,.prose td{border:1px solid var(--line);padding:10px;text-align:left}.prose th{background:#fff3d6}.prose h2{margin-top:1.4em}.prose h3{margin-top:1.2em}.small{color:var(--muted);font-size:.92rem}
+
+.consent{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:720px;margin-inline:auto;background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:18px 20px}
+.consent[hidden]{display:none}
+.consent p{margin:0 0 12px;color:var(--ink)}
+.consent-actions{display:flex;gap:10px;flex-wrap:wrap}
+.consent .btn{padding:10px 22px}
+.linklike{background:none;border:0;padding:0;font:inherit;color:#f4c95d;cursor:pointer}
+.linklike:hover{text-decoration:underline}
+@media print{.consent{display:none}}

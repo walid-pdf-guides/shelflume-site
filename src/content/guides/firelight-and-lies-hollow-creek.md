@@ -6,6 +6,8 @@ category: "Our Books"
 audience: "Adult readers of firefighter and small-town romantic suspense"
 readingMinutes: 6
 tags: ["Hollow Creek", "romantic suspense", "firefighter romance", "single mother romance", "our books"]
+image: "/images/covers/firelight-and-lies.jpg"
+imageAlt: "Firelight and Lies cover by Walid Farhani"
 ---
 
 ![Firelight and Lies cover by Walid Farhani](/images/covers/firelight-and-lies.jpg)

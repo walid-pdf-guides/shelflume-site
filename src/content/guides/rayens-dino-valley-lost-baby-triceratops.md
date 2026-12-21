@@ -6,6 +6,8 @@ category: "Our Books"
 audience: "Parents of children ages 4–8 who love dinosaurs and bedtime stories"
 readingMinutes: 6
 tags: ["Rayen's Dino Valley", "dinosaur books", "bedtime stories", "picture books", "our books"]
+image: "/images/covers/rayen-lost-baby-triceratops.png"
+imageAlt: "Rayen's Dino Valley Adventures: The Lost Baby Triceratops cover by Walid Farhani"
 ---
 
 ![Rayen's Dino Valley Adventures: The Lost Baby Triceratops cover by Walid Farhani](/images/covers/rayen-lost-baby-triceratops.png)

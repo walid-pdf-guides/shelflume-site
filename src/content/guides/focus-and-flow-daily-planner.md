@@ -6,6 +6,8 @@ category: "Our Books"
 audience: "Busy professionals and students"
 readingMinutes: 5
 tags: ["daily planner", "time blocking", "productivity planner", "habit tracker", "time management", "undated planner"]
+image: "/images/covers/focus-and-flow-planner.png"
+imageAlt: "Focus & Flow cover"
 ---
 
 ![Focus & Flow cover](/images/covers/focus-and-flow-planner.png)

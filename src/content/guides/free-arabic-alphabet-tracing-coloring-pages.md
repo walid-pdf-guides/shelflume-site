@@ -79,7 +79,7 @@ Because every child works at their own pace on the same page, the activity suits
 
 Once your child recognizes most letters and can trace them comfortably, natural next steps are: connecting letters into simple two-letter combinations, matching letters to pictures of familiar words, and hearing the letters inside short read-aloud stories. There is no rush. A solid, happy familiarity with the 28 shapes — dots and all — is the foundation everything else stands on, and it is exactly what these pages build.
 
-If you are raising a bilingual reader, you will find more gentle, practical ideas in our [Bilingual Arabic–English corner](/bilingual-arabic-english), and teachers can explore free classroom helpers in [Teacher Tools](/teacher-tools).
+If you are raising a bilingual reader, you will find more gentle, practical ideas in our [Bilingual Arabic–English corner](/bilingual-books), and teachers can explore free classroom helpers in [Teacher Tools](/teacher-tools).
 
 **[Download the free PDF: Arabic Alphabet Tracing and Coloring Pages](/downloads/arabic-alphabet-tracing-coloring.pdf)**
 

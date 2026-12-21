@@ -6,6 +6,8 @@ category: "Our Books"
 audience: "Teen students"
 readingMinutes: 5
 tags: ["student planner", "academic planner", "teen girls", "habit tracker", "self-care", "school organization"]
+image: "/images/covers/bloom-and-study-planner.png"
+imageAlt: "Bloom & Study cover"
 ---
 
 ![Bloom & Study cover](/images/covers/bloom-and-study-planner.png)

@@ -10,7 +10,9 @@ const guides = defineCollection({
     category: z.string(),
     audience: z.string(),
     readingMinutes: z.number(),
-    tags: z.array(z.string()).default([])
+    tags: z.array(z.string()).default([]),
+    image: z.string().optional(),
+    imageAlt: z.string().optional()
   })
 });
 

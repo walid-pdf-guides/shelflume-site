@@ -6,6 +6,8 @@ category: "Our Books"
 audience: "Parents and teachers of children ages 4–8 who love gentle picture books"
 readingMinutes: 6
 tags: ["Zayna's Seven Lights", "picture books", "kindness", "bedtime stories", "our books"]
+image: "/images/covers/zayna-lost-lighthouse.png"
+imageAlt: "Zayna and the Lost Lighthouse cover by Walid Farhani"
 ---
 
 ![Zayna and the Lost Lighthouse cover by Walid Farhani](/images/covers/zayna-lost-lighthouse.png)

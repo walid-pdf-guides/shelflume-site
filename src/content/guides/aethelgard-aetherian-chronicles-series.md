@@ -6,6 +6,8 @@ category: "Our Books"
 audience: "Young adult and teen readers"
 readingMinutes: 6
 tags: ["young adult", "dystopian fantasy", "Aethelgard", "series reading order", "teen books"]
+image: "/images/covers/aethelgard-lumina-bearer.png"
+imageAlt: "Aethelgard: The Lumina Bearer cover by Walid Farhani"
 ---
 
 ![Aethelgard: The Lumina Bearer cover by Walid Farhani](/images/covers/aethelgard-lumina-bearer.png)

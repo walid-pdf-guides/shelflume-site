@@ -6,6 +6,8 @@ category: "Our Books"
 audience: "Adult readers of steamy small-town romance"
 readingMinutes: 6
 tags: ["Blue Cedar Falls", "small-town romance", "reading order", "steamy romance", "our books"]
+image: "/images/covers/begin-again-blue-cedar-falls.jpg"
+imageAlt: "Begin Again in Blue Cedar Falls cover by Walid Farhani"
 ---
 
 ![Begin Again in Blue Cedar Falls cover by Walid Farhani](/images/covers/begin-again-blue-cedar-falls.jpg)

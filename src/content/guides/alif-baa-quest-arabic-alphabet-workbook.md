@@ -6,6 +6,8 @@ category: "Our Books"
 audience: "Parents and teachers of children ages 4–8 learning the Arabic alphabet"
 readingMinutes: 6
 tags: ["Alif Baa Quest", "Arabic alphabet", "workbook", "bilingual books", "our books"]
+image: "/images/covers/alif-baa-quest-book1.png"
+imageAlt: "Alif Baa Quest Book 1 cover by Walid Farhani"
 ---
 
 ![Alif Baa Quest Book 1 cover by Walid Farhani](/images/covers/alif-baa-quest-book1.png)

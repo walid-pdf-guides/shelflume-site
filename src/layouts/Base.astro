@@ -1,9 +1,11 @@
 ---
 import '../styles/global.css';
 import { site } from '../data/site';
-const { title = site.name, description = site.description, path = '/' } = Astro.props;
+const { title = site.name, description = site.description, path = '/', image = '/images/og-default.jpg', imageAlt = 'Shelflume — Find the right book for every reader. Kids’ books, bilingual reading, and teacher tools.' } = Astro.props;
 const fullTitle = title === site.name ? `${site.name} — ${site.tagline}` : `${title} | ${site.name}`;
 const canonical = new URL(path, Astro.site).toString();
+const ogImage = new URL(image, Astro.site).toString();
+const isDefaultImage = image === '/images/og-default.jpg';
 const schema = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
@@ -17,11 +19,51 @@ const schema = {
 <html lang="en-US">
   <head>
     <meta charset="utf-8" />
-    <!-- Google Analytics 4 (measurement ID provided by Walid 2026-12-20) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-RJDXV02HN0"></script>
-    <script is:inline>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-RJDXV02HN0');</script>
-    <!-- Google Tag Manager (container GTM-KP5ZXHN3, provided by Walid 2026-12-20) -->
-    <script is:inline>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-KP5ZXHN3');</script>
+    <!-- Analytics consent: GA4 (G-RJDXV02HN0) and GTM (GTM-KP5ZXHN3) load ONLY after the
+         visitor accepts in the consent banner. Default is denied; choice is stored locally. -->
+    <script is:inline>
+      (function () {
+        var KEY = 'shelflume-consent';
+        window.dataLayer = window.dataLayer || [];
+        function loadAnalytics() {
+          if (window.__shelflumeAnalyticsLoaded) return;
+          window.__shelflumeAnalyticsLoaded = true;
+          var ga = document.createElement('script');
+          ga.async = true;
+          ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-RJDXV02HN0';
+          document.head.appendChild(ga);
+          function gtag() { window.dataLayer.push(arguments); }
+          window.gtag = gtag;
+          gtag('js', new Date());
+          gtag('config', 'G-RJDXV02HN0');
+          window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+          var gtm = document.createElement('script');
+          gtm.async = true;
+          gtm.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-KP5ZXHN3';
+          document.head.appendChild(gtm);
+        }
+        function stored() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+        window.__shelflumeConsent = {
+          choose: function (value) {
+            try { localStorage.setItem(KEY, value); } catch (e) {}
+            var banner = document.getElementById('consent-banner');
+            if (banner) banner.hidden = true;
+            if (value === 'accepted') loadAnalytics();
+          },
+          reopen: function () {
+            var banner = document.getElementById('consent-banner');
+            if (banner) { banner.hidden = false; banner.querySelector('button')?.focus(); }
+          }
+        };
+        if (stored() === 'accepted') loadAnalytics();
+        document.addEventListener('DOMContentLoaded', function () {
+          if (!stored()) {
+            var banner = document.getElementById('consent-banner');
+            if (banner) banner.hidden = false;
+          }
+        });
+      })();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
@@ -31,11 +73,19 @@ const schema = {
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:site_name" content={site.name} />
+    <meta property="og:image" content={ogImage} />
+    {isDefaultImage && <meta property="og:image:width" content="1200" />}
+    {isDefaultImage && <meta property="og:image:height" content="630" />}
+    <meta property="og:image:alt" content={imageAlt} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+    <meta name="twitter:image:alt" content={imageAlt} />
     <script type="application/ld+json" set:html={JSON.stringify(schema)} />
   </head>
   <body>
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KP5ZXHN3" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <header class="site">
       <div class="wrap nav">
         <a class="brand" href="/"><span class="logo">{site.logoText}</span>{site.name}</a>
@@ -43,8 +93,8 @@ const schema = {
           <a href="/guides">Guides</a>
           <a href="/kids-books">Kids’ Books</a>
           <a href="/bilingual-books">Bilingual</a>
-          <a href="/novels">Novels</a>
           <a href="/teacher-tools">Teacher Tools</a>
+          <a href="/novels">Novels</a>
           <a href="/free-printables">Free Printables</a>
           <a href="/book-matchmaker">Book Matchmaker</a>
           <a href="/our-books">Our Books</a>
@@ -61,14 +111,21 @@ const schema = {
         </div>
         <div>
           <strong>Explore</strong>
-          <p><a href="/kids-books">Kids’ books</a><br /><a href="/bilingual-books">Bilingual books</a><br /><a href="/novels">Novels</a><br /><a href="/teacher-tools">Teacher tools</a></p>
+          <p><a href="/kids-books">Kids’ books</a><br /><a href="/bilingual-books">Bilingual books</a><br /><a href="/teacher-tools">Teacher tools</a><br /><a href="/novels">Novels</a></p>
         </div>
         <div>
           <strong>Trust</strong>
-          <p><a href="/about">About</a><br /><a href="/editorial-policy">Editorial policy</a><br /><a href="/affiliate-disclosure">Affiliate disclosure</a><br /><a href="/privacy">Privacy</a><br /><a href="/contact">Contact</a></p>
+          <p><a href="/about">About</a><br /><a href="/editorial-policy">Editorial policy</a><br /><a href="/affiliate-disclosure">Affiliate disclosure</a><br /><a href="/privacy">Privacy</a><br /><a href="/contact">Contact</a><br /><button type="button" class="linklike" onclick="window.__shelflumeConsent && window.__shelflumeConsent.reopen()">Cookie choices</button></p>
         </div>
       </div>
       <div class="wrap small">© {new Date().getFullYear()} {site.name}. Book covers and titles belong to their respective owners.</div>
     </footer>
+    <div id="consent-banner" class="consent" role="region" aria-label="Cookie consent" hidden>
+      <p><strong>We value your privacy.</strong> Shelflume uses Google Analytics to understand which guides help readers. Analytics cookies load only if you accept. See our <a href="/privacy">privacy policy</a>.</p>
+      <div class="consent-actions">
+        <button type="button" class="btn" onclick="window.__shelflumeConsent.choose('accepted')">Accept</button>
+        <button type="button" class="btn alt" onclick="window.__shelflumeConsent.choose('declined')">Decline</button>
+      </div>
+    </div>
   </body>
 </html>

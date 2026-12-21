@@ -6,6 +6,8 @@ category: "Our Books"
 audience: "High school, college and homeschool students"
 readingMinutes: 5
 tags: ["student planner", "weekly planner", "study organization", "habit tracker", "school supplies"]
+image: "/images/covers/sage-and-study-planner.png"
+imageAlt: "Sage & Study Planner cover"
 ---
 
 ![Sage & Study Planner cover](/images/covers/sage-and-study-planner.png)

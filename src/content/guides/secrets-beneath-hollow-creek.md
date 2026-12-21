@@ -6,6 +6,8 @@ category: "Our Books"
 audience: "Adult readers of small-town romantic suspense"
 readingMinutes: 6
 tags: ["Hollow Creek", "romantic suspense", "small-town romance", "bookshop romance", "our books"]
+image: "/images/covers/secrets-beneath-hollow-creek.jpg"
+imageAlt: "Secrets Beneath Hollow Creek cover by Walid Farhani"
 ---
 
 ![Secrets Beneath Hollow Creek cover by Walid Farhani](/images/covers/secrets-beneath-hollow-creek.jpg)
