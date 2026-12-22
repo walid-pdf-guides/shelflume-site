@@ -154,6 +154,42 @@ def librarian_tracker():
     lines(c, y, [f"{i}.  ________________________________________" for i in range(1,6)], gap=9*mm)
     c.showPage(); c.save()
 
+def ai_voice_checklist():
+    c = canvas.Canvas(str(OUT / "ai-lesson-planning-voice-checklist.pdf"), pagesize=A4)
+    y = header(c, "Voice-First Lesson Planning Checklist", "Let the tool draft the middle. Keep the objective, hook and voice yours.")
+    y = section(c, y, "Mine to write first")
+    y = lines(c, y, ["Objective: by the end, students will be able to ____________________", "Exit question that proves it: ____________________", "My hook / example from our class: ____________________"], gap=10*mm)
+    y = section(c, y - 2*mm, "Five-step workflow (about 20 minutes)")
+    y = lines(c, y, ["1. Objective + ending written by me (3 min)", "2. Generate the middle, with grade, time and class context (5 min)", "3. Replace the hook and one example with my own (5 min)", "4. Check every fact, answer and leveled text myself (5 min)", "5. Cut one thing - protect discussion time (2 min)"], checkbox=True)
+    y = section(c, y - 2*mm, "Before it reaches my class")
+    lines(c, y, ["No identifiable student data pasted into an unapproved tool", "School / district / board AI policy followed", "I could defend every line with my name on it"], checkbox=True)
+    c.showPage(); c.save()
+
+def discussion_cards():
+    c = canvas.Canvas(str(OUT / "picture-book-discussion-question-cards.pdf"), pagesize=A4)
+    y = header(c, "Picture Book Discussion Questions", "Pick two or three per reading. A conversation, never a quiz.")
+    y = section(c, y, "Before reading")
+    y = lines(c, y, ["What do you notice on the cover?", "What words in the title make you curious?", "Have you ever felt like the person on this cover looks?"], checkbox=True)
+    y = section(c, y - 2*mm, "During reading")
+    y = lines(c, y, ["What does the character want? What is in the way?", "What just changed? How can you tell?", "What do you think will happen? What makes you think so?", "The words say one thing - what does the picture say?"], checkbox=True)
+    y = section(c, y - 2*mm, "After reading")
+    lines(c, y, ["When did the feeling change? What happened right before?", "What choice did they make? What else could they have tried?", "Which page would you step into? What would you do there?", "What question would you ask the author or illustrator?"], checkbox=True)
+    c.showPage(); c.save()
+
+def small_town_paths():
+    c = canvas.Canvas(str(OUT / "small-town-suspense-reading-paths.pdf"), pagesize=A4)
+    y = header(c, "Small-Town Suspense Reading Paths", "Three fictional towns, never blurred together.")
+    y = section(c, y, "My path and where I am")
+    rows=["Secret-keeping town - Cowles, Tattered & Torn - I am on book: ____",
+          "Secret-keeping town - Cowles, Lost & Found - I am on book: ____",
+          "Sheriff + newcomer - Perry, Jamison Valley - I am on book: ____",
+          "Bookish cozy break - librarian detective - I am on book: ____",
+          "Hollow Creek (ours) - I am on book: ____"]
+    y = lines(c, y, rows, gap=11*mm, size=10)
+    y = section(c, y - 2*mm, "Before I start a new series")
+    lines(c, y, ["Register checked: heat level and danger level suit me", "Read in order - town arcs accumulate", "Alternate heavy and light to finish long series"], checkbox=True)
+    c.showPage(); c.save()
+
 if __name__ == "__main__":
-    bedtime(); kindness(); bilingual(); arabic_tracker(); dinosaur(); bilingual_planner(); romantic_tracker(); clean_checklist(); librarian_tracker()
+    bedtime(); kindness(); bilingual(); arabic_tracker(); dinosaur(); bilingual_planner(); romantic_tracker(); clean_checklist(); librarian_tracker(); ai_voice_checklist(); discussion_cards(); small_town_paths()
     print("gift PDFs:", sorted(p.name for p in OUT.glob("*.pdf")))
