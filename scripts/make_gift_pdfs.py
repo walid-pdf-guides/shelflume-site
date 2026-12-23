@@ -190,6 +190,37 @@ def small_town_paths():
     lines(c, y, ["Register checked: heat level and danger level suit me", "Read in order - town arcs accumulate", "Alternate heavy and light to finish long series"], checkbox=True)
     c.showPage(); c.save()
 
+def christmas_eve_planner():
+    c = canvas.Canvas(str(OUT / "christmas-eve-read-alouds-picture-books-december-24.pdf"), pagesize=A4)
+    y = header(c, "Christmas Eve Read-Aloud Planner", "December 24: one funny favorite, one story with heart, one calm classic to close.")
+    y = section(c, y, "Tonight's three-book arc")
+    y = lines(c, y, ["1. Funny or familiar:  ________________________________", "2. Story with heart:  ________________________________", "3. Final classic:  ________________________________"], gap=10*mm)
+    y = section(c, y - 2*mm, "Who reads what?")
+    y = lines(c, y, ["Grown-up reads:  ________________________________", "Child joins in on:  ________________________________", "Older sibling reads:  ________________________________"], gap=10*mm)
+    y = section(c, y - 2*mm, "Before the last book")
+    y = lines(c, y, ["Pajamas on", "Teeth brushed", "Lights lowered", "One question about the story"], checkbox=True)
+    y = section(c, y - 2*mm, "Remember this year")
+    y = lines(c, y, ["The question my child asked:  ________________________", "The page we laughed at:  ________________________", "Next year we will read again:  ________________________"], gap=10*mm)
+    c.showPage(); c.save()
+
+def winter_activity_pack():
+    c = canvas.Canvas(str(OUT / "winter-picture-books-preschoolers-snow-hibernation-cozy-nights.pdf"), pagesize=A4)
+    y = header(c, "Winter Picture Book Activity Pack", "For ages 3-5: snow to notice, animals to sort, cozy nights to remember.")
+    y = section(c, y, "Snow-day checklist (or a cold, bright day)")
+    y = lines(c, y, ["Make three kinds of tracks", "Catch or count falling flakes for one minute", "Find something that changed outside", "Warm up with a drink and a story"], checkbox=True)
+    y = section(c, y - 2*mm, "Over and under the snow: draw both worlds")
+    c.setStrokeColor(TEAL); c.roundRect(15*mm, y - 52*mm, W - 30*mm, 52*mm, 4*mm, stroke=1, fill=0)
+    c.setFillColor(INK); c.setFont("Helvetica", 9)
+    c.drawString(18*mm, y - 8*mm, "Above the snow: what can you see?")
+    c.setStrokeColor(GOLD); c.line(15*mm, y - 28*mm, W - 15*mm, y - 28*mm)
+    c.setFillColor(INK); c.drawString(18*mm, y - 34*mm, "Under the snow: who might be sleeping or hiding?")
+    y -= 60*mm
+    y = section(c, y, "Animal winter sort (say it, then draw one)")
+    y = lines(c, y, ["Sleeps a lot:  ________________________________", "Stays active:  ________________________________", "Travels somewhere warmer:  ________________________________"], gap=9*mm)
+    y = section(c, y - 2*mm, "Cozy-night reading log")
+    lines(c, y, [f"{d}:  ________________________________________" for d in ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"]], gap=8*mm)
+    c.showPage(); c.save()
+
 if __name__ == "__main__":
-    bedtime(); kindness(); bilingual(); arabic_tracker(); dinosaur(); bilingual_planner(); romantic_tracker(); clean_checklist(); librarian_tracker(); ai_voice_checklist(); discussion_cards(); small_town_paths()
+    bedtime(); kindness(); bilingual(); arabic_tracker(); dinosaur(); bilingual_planner(); romantic_tracker(); clean_checklist(); librarian_tracker(); ai_voice_checklist(); discussion_cards(); small_town_paths(); christmas_eve_planner(); winter_activity_pack()
     print("gift PDFs:", sorted(p.name for p in OUT.glob("*.pdf")))
