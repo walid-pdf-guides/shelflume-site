@@ -221,6 +221,37 @@ def winter_activity_pack():
     lines(c, y, [f"{d}:  ________________________________________" for d in ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"]], gap=8*mm)
     c.showPage(); c.save()
 
+def bookshop_bakery_tracker():
+    c = canvas.Canvas(str(OUT / "cozy-mysteries-set-in-bookshops-and-bakeries.pdf"), pagesize=A4)
+    y = header(c, "Bookshop & Bakery Cozy Tracker", "Six counters, six towns, never blurred together. Read in order.")
+    y = section(c, y, "Series on my shelf")
+    rows=["Secret, Book & Scone (Adams) - Nora, Miracle Springs - I am on book: ____",
+          "Booktown (Barrett) - Tricia, Stoneham - I am on book: ____",
+          "Scottish Bookshop (Shelton) - Delaney, Edinburgh - I am on book: ____",
+          "Bakeshop (Alexander) - Jules, Ashland - I am on book: ____",
+          "Cupcake Bakery (McKinlay) - Mel & Angie, Scottsdale - I am on book: ____",
+          "Hannah Swensen (Fluke) - Hannah, Lake Eden - I am on book: ____"]
+    y = lines(c, y, rows, gap=11*mm, size=10)
+    y = section(c, y - 2*mm, "My cozy rules")
+    y = lines(c, y, ["Give a series two books before judging it.", "Read in order - friendships and romances accumulate.", "Note the recipe or book I want to try: ____________________"], checkbox=True)
+    y = section(c, y - 2*mm, "Clues I spotted before the sleuth")
+    lines(c, y, [f"{i}.  ________________________________________" for i in range(1,5)], gap=9*mm)
+    c.showPage(); c.save()
+
+def feelings_pack():
+    c = canvas.Canvas(str(OUT / "picture-books-about-feelings-ages-3-5-calm-down-activities.pdf"), pagesize=A4)
+    y = header(c, "Feelings & Calm-Down Pack", "For ages 3-5: name it, choose a calm-down, repair after the roar.")
+    y = section(c, y, "Which color is my heart right now? (circle or color)")
+    y = lines(c, y, ["Yellow = happy      Blue = sad      Red = angry", "Black = scared      Green = calm      Two colors at once is okay"], gap=9*mm, size=11)
+    y = section(c, y - 2*mm, "Draw my feeling here")
+    c.setStrokeColor(TEAL); c.roundRect(15*mm, y - 48*mm, W - 30*mm, 48*mm, 4*mm, stroke=1, fill=0)
+    y -= 56*mm
+    y = section(c, y, "My three calm-down choices (practice when calm)")
+    y = lines(c, y, ["Sophie spot: go to my cushion corner and rest.", "Rabbit quiet: sit close to a grown-up, no talking needed.", "Bear breath: smell the flower, blow out the candles."], checkbox=True)
+    y = section(c, y - 2*mm, "After the roar, I can repair")
+    lines(c, y, ["Say sorry in words or with a drawing.", "Fix one small thing.", "Ask: do you want a hug, or space?"], checkbox=True)
+    c.showPage(); c.save()
+
 if __name__ == "__main__":
-    bedtime(); kindness(); bilingual(); arabic_tracker(); dinosaur(); bilingual_planner(); romantic_tracker(); clean_checklist(); librarian_tracker(); ai_voice_checklist(); discussion_cards(); small_town_paths(); christmas_eve_planner(); winter_activity_pack()
+    bedtime(); kindness(); bilingual(); arabic_tracker(); dinosaur(); bilingual_planner(); romantic_tracker(); clean_checklist(); librarian_tracker(); ai_voice_checklist(); discussion_cards(); small_town_paths(); christmas_eve_planner(); winter_activity_pack(); bookshop_bakery_tracker(); feelings_pack()
     print("gift PDFs:", sorted(p.name for p in OUT.glob("*.pdf")))
