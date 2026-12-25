@@ -252,6 +252,43 @@ def feelings_pack():
     lines(c, y, ["Say sorry in words or with a drawing.", "Fix one small thing.", "Ask: do you want a hug, or space?"], checkbox=True)
     c.showPage(); c.save()
 
+def arabic_games_card():
+    c = canvas.Canvas(str(OUT / "arabic-alphabet-games-to-play-at-home.pdf"), pagesize=A4)
+    y = header(c, "Arabic Alphabet Games Card", "Six games, no worksheets. One a day, stop while it is still fun.")
+    y = section(c, y, "The six games")
+    y = lines(c, y, ["Letter Hunt - capture this week's letter around the home, say name + sound.",
+                     "Dot Detective - show the dots with fingers: how many, above or below?",
+                     "Sound Basket - fish out objects whose Arabic name starts with the sound.",
+                     "Body Letters - make the letter shape with your whole body, then air-write it.",
+                     "Kitchen Labels - five sticky-note words, said every time you use the object.",
+                     "Story Hunt - find every target letter hiding in a favourite picture book."], checkbox=True, gap=8*mm, size=10)
+    y = section(c, y - 2*mm, "Dot detective cheat sheet")
+    y = lines(c, y, ["Baa 1 dot below / Taa 2 above / Thaa 3 above - same shape!",
+                     "Jeem 1 dot inside / Haa no dot / Khaa 1 dot above.",
+                     "Seen no dots / Sheen 3 dots above.  Saad no dot / Daad 1 dot above."], gap=8*mm, size=10)
+    y = section(c, y - 2*mm, "Our week (tick each day)")
+    lines(c, y, [f"{d}:  ____________________   letter of the week:  ______" for d in ["Mon", "Tue", "Wed", "Thu", "Fri", "Weekend"]], checkbox=True, gap=8*mm, size=10)
+    c.showPage(); c.save()
+
+def protector_tracker():
+    c = canvas.Canvas(str(OUT / "romantic-suspense-protector-hero-series-in-order.pdf"), pagesize=A4)
+    y = header(c, "Protector Hero Series Tracker", "Five rosters of heroes. Start at book one, mark your place.")
+    y = section(c, y, "Series on my shelf (start book - heat / darkness)")
+    rows=["The Protectors (Barton) - This Side of Heaven - moderate / standard. I am on book: ____",
+          "Heroes for Hire (McCoy) - Running for Cover - clean / genuine danger. I am on book: ____",
+          "Troubleshooters (Brockmann) - The Unsung Hero - open-door / terrorism. I am on book: ____",
+          "KGI (Banks) - The Darkest Hour - high-heat / intense. I am on book: ____",
+          "Reynolds Protective (Sharp) - Archer - open-door / small town. I am on book: ____"]
+    y = lines(c, y, rows, gap=11*mm, size=10)
+    y = section(c, y - 2*mm, "My protector rules")
+    y = lines(c, y, ["Start at book one - ensembles are built early.",
+                     "One chapter calibrates heat and darkness honestly.",
+                     "Alternate intensity: dark binge, then a clean or gentle one."], checkbox=True)
+    y = section(c, y - 2*mm, "Favourite protector so far, and why")
+    lines(c, y, ["______________________________________________________________",
+                 "______________________________________________________________"], gap=10*mm)
+    c.showPage(); c.save()
+
 if __name__ == "__main__":
-    bedtime(); kindness(); bilingual(); arabic_tracker(); dinosaur(); bilingual_planner(); romantic_tracker(); clean_checklist(); librarian_tracker(); ai_voice_checklist(); discussion_cards(); small_town_paths(); christmas_eve_planner(); winter_activity_pack(); bookshop_bakery_tracker(); feelings_pack()
+    bedtime(); kindness(); bilingual(); arabic_tracker(); dinosaur(); bilingual_planner(); romantic_tracker(); clean_checklist(); librarian_tracker(); ai_voice_checklist(); discussion_cards(); small_town_paths(); christmas_eve_planner(); winter_activity_pack(); bookshop_bakery_tracker(); feelings_pack(); arabic_games_card(); protector_tracker()
     print("gift PDFs:", sorted(p.name for p in OUT.glob("*.pdf")))
