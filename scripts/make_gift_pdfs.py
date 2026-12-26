@@ -289,6 +289,46 @@ def protector_tracker():
                  "______________________________________________________________"], gap=10*mm)
     c.showPage(); c.save()
 
+def space_explorer_log():
+    c = canvas.Canvas(str(OUT / "space-books-curious-6-8-year-olds.pdf"), pagesize=A4)
+    y = header(c, "Space Explorer Log", "For curious 6-8-year-olds: watch the Moon, learn the planets, ask big questions.")
+    y = section(c, y, "Moonwatch: draw the Moon three times")
+    y = lines(c, y, ["Night 1  date: __________   shape I saw:  ( draw in the box below )",
+                     "Night 2  date: __________   what changed? ____________________",
+                     "Night 3  date: __________   what changed? ____________________"], gap=9*mm, size=10)
+    c.setStrokeColor(TEAL); c.roundRect(15*mm, y - 34*mm, W - 30*mm, 34*mm, 4*mm, stroke=1, fill=0)
+    y -= 42*mm
+    y = section(c, y, "Planet order checklist (tick when you can say it by heart)")
+    y = lines(c, y, ["Mercury - Venus - Earth - Mars", "Jupiter - Saturn - Uranus - Neptune",
+                     "My favourite planet is ____________ because ____________________"], checkbox=True, gap=8*mm, size=10)
+    y = section(c, y, "Question parking lot (look one up together each week)")
+    y = lines(c, y, [f"{i}.  ________________________________________" for i in range(1,4)], gap=8*mm, size=10)
+    y = section(c, y, "Design your own rover")
+    lines(c, y, ["Its name: ____________  It explores: ____________",
+                 "Its special tool: ____________  It moves by: ____________"], gap=8*mm, size=10)
+    c.showPage(); c.save()
+
+def graphic_novel_tracker():
+    c = canvas.Canvas(str(OUT / "graphic-novels-reluctant-readers-ages-8-12.pdf"), pagesize=A4)
+    y = header(c, "Graphic Novel Series Tracker", "For ages 8-12: match the reader, stock the next volume, finish the series.")
+    y = section(c, y, "Match the reader")
+    y = lines(c, y, ["Needs laughs and speed: Dog Man, Cat Kid Comic Club, InvestiGators",
+                     "Wants adventure: Hilo, then Amulet",
+                     "Dragon or fantasy fan: Wings of Fire graphic novels",
+                     "Wants real life: Smile, then New Kid"], checkbox=True, gap=8*mm, size=10)
+    y = section(c, y, "Series I am reading (tick each finished book)")
+    rows=["Dog Man (Pilkey) - I am on book: ____   finished: [ ] [ ] [ ] [ ] [ ]",
+          "Amulet (Kibuishi) - I am on book: ____   finished: [ ] [ ] [ ] [ ] [ ]",
+          "Wings of Fire GN (Sutherland) - I am on book: ____   finished: [ ] [ ] [ ] [ ]",
+          "My next series: ____________________  first book ready? [ ]"]
+    y = lines(c, y, rows, gap=10*mm, size=10)
+    y = section(c, y, "Draw your own panel: what happens next?")
+    c.setStrokeColor(TEAL); c.roundRect(15*mm, y - 52*mm, W - 30*mm, 52*mm, 4*mm, stroke=1, fill=0)
+    y -= 60*mm
+    y = section(c, y, "My verdict (one line per book)")
+    lines(c, y, [f"{i}.  ________________________________________" for i in range(1,4)], gap=8*mm, size=10)
+    c.showPage(); c.save()
+
 if __name__ == "__main__":
-    bedtime(); kindness(); bilingual(); arabic_tracker(); dinosaur(); bilingual_planner(); romantic_tracker(); clean_checklist(); librarian_tracker(); ai_voice_checklist(); discussion_cards(); small_town_paths(); christmas_eve_planner(); winter_activity_pack(); bookshop_bakery_tracker(); feelings_pack(); arabic_games_card(); protector_tracker()
+    bedtime(); kindness(); bilingual(); arabic_tracker(); dinosaur(); bilingual_planner(); romantic_tracker(); clean_checklist(); librarian_tracker(); ai_voice_checklist(); discussion_cards(); small_town_paths(); christmas_eve_planner(); winter_activity_pack(); bookshop_bakery_tracker(); feelings_pack(); arabic_games_card(); protector_tracker(); space_explorer_log(); graphic_novel_tracker()
     print("gift PDFs:", sorted(p.name for p in OUT.glob("*.pdf")))
