@@ -329,6 +329,53 @@ def graphic_novel_tracker():
     lines(c, y, [f"{i}.  ________________________________________" for i in range(1,4)], gap=8*mm, size=10)
     c.showPage(); c.save()
 
+def quiz_quality_checklist():
+    c = canvas.Canvas(str(OUT / "ai-tools-for-teachers-quizzes-worksheets-in-minutes.pdf"), pagesize=A4)
+    y = header(c, "Quiz & Worksheet Quality Checklist", "Five minutes of checking before any AI-made quiz reaches students.")
+    y = section(c, y, "The five-minute fairness check")
+    y = lines(c, y, ["Answer every question yourself, cold - hesitation means rewrite.",
+                     "Check the key against its one-line justification.",
+                     "Hunt for a second defensible correct answer among distractors.",
+                     "Vocabulary matches what I actually taught.",
+                     "Reading load fits the subject - short stems, no decoration.",
+                     "Names, examples and contexts are respectful and fair."], checkbox=True, gap=8*mm, size=10)
+    y = section(c, y - 2*mm, "Copy-ready prompt starter")
+    y = lines(c, y, ["Grade ___ . Source text: [paste your passage/notes].",
+                     "Make ___ questions: ___ multiple choice, ___ short answer.",
+                     "Avoid: topics not in the source. Include an answer key with",
+                     "a one-line justification for each answer."], gap=8*mm, size=10)
+    y = section(c, y - 2*mm, "Which tool for which job")
+    y = lines(c, y, ["All-in-one bench (quiz, worksheet, exit ticket): MagicSchool",
+                     "Quiz from a Doc, Slides or video already open: Brisk Teaching",
+                     "Same text at several reading levels: Diffit",
+                     "Live game-paced check + item report: Wayground"], checkbox=True, gap=8*mm, size=10)
+    y = section(c, y - 2*mm, "This week's checks (lesson - tool - checked?)")
+    rows = [f"{d}: ______________________________  tool: __________  [ ]" for d in ["Mon", "Tue", "Wed", "Thu", "Fri"]]
+    lines(c, y, rows, gap=9*mm, size=10)
+    c.showPage(); c.save()
+
+def reading_routine_tracker():
+    c = canvas.Canvas(str(OUT / "15-minute-reading-routine-busy-parents.pdf"), pagesize=A4)
+    y = header(c, "Our 15-Minute Reading Routine", "Small and daily beats long and occasional. Two minutes still counts.")
+    y = section(c, y, "Our anchor (the event we read right after)")
+    y = lines(c, y, ["We read right after: ______________________________________",
+                     "The book waits at: ________________________________________"], gap=9*mm, size=11)
+    y = section(c, y - 2*mm, "The routine in three parts")
+    y = lines(c, y, ["5 min - Choose: child picks from 2-3 books in the stack.",
+                     "5-8 min - Read: one picture book or one chapter.",
+                     "2-5 min - Talk: one question, never a quiz."], checkbox=True, gap=8*mm, size=10)
+    y = section(c, y - 2*mm, "Four-week streak (tick each day we read)")
+    rows = [f"Week {w}:   Mon [ ]  Tue [ ]  Wed [ ]  Thu [ ]  Fri [ ]  Sat [ ]  Sun [ ]" for w in range(1, 5)]
+    y = lines(c, y, rows, gap=9*mm, size=11)
+    y = section(c, y - 2*mm, "One question after the story (pick one)")
+    y = lines(c, y, ["Which page would you like to live in?",
+                     "What should she/he do next?",
+                     "Who in this book is most like you? Why?",
+                     "What surprised you most?"], gap=8*mm, size=10)
+    y = section(c, y - 2*mm, "Books we loved (title - one word verdict)")
+    lines(c, y, [f"{i}. __________________________________  ____________" for i in range(1, 4)], gap=9*mm, size=10)
+    c.showPage(); c.save()
+
 if __name__ == "__main__":
-    bedtime(); kindness(); bilingual(); arabic_tracker(); dinosaur(); bilingual_planner(); romantic_tracker(); clean_checklist(); librarian_tracker(); ai_voice_checklist(); discussion_cards(); small_town_paths(); christmas_eve_planner(); winter_activity_pack(); bookshop_bakery_tracker(); feelings_pack(); arabic_games_card(); protector_tracker(); space_explorer_log(); graphic_novel_tracker()
+    bedtime(); kindness(); bilingual(); arabic_tracker(); dinosaur(); bilingual_planner(); romantic_tracker(); clean_checklist(); librarian_tracker(); ai_voice_checklist(); discussion_cards(); small_town_paths(); christmas_eve_planner(); winter_activity_pack(); bookshop_bakery_tracker(); feelings_pack(); arabic_games_card(); protector_tracker(); space_explorer_log(); graphic_novel_tracker(); quiz_quality_checklist(); reading_routine_tracker()
     print("gift PDFs:", sorted(p.name for p in OUT.glob("*.pdf")))
