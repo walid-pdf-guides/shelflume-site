@@ -376,6 +376,46 @@ def reading_routine_tracker():
     lines(c, y, [f"{i}. __________________________________  ____________" for i in range(1, 4)], gap=9*mm, size=10)
     c.showPage(); c.save()
 
+def ramadan_eid_tracker():
+    c = canvas.Canvas(str(OUT / "bilingual-arabic-english-books-ramadan-eid-kids.pdf"), pagesize=A4)
+    y = header(c, "Ramadan & Eid Reading Tracker", "One story most nights: English, Arabic, or retold from the pictures.")
+    y = section(c, y, "Our moon-phase reading log (tick each night we read)")
+    rows = [f"Week {w}:  Mon [ ]  Tue [ ]  Wed [ ]  Thu [ ]  Fri [ ]  Sat [ ]  Sun [ ]" for w in range(1,5)]
+    y = lines(c, y, rows, gap=9*mm, size=11)
+    y = section(c, y-2*mm, "Bilingual word of the day")
+    y = lines(c, y, ["Arabic word: ____________________  Say it: ____________________",
+                     "English meaning: ________________________________________",
+                     "Where we heard it (book / table / mosque): ____________________"], gap=9*mm, size=10)
+    y = section(c, y-2*mm, "Kindness and giving checklist")
+    y = lines(c, y, ["Help prepare iftar or set the table.", "Share dates or food with a neighbour.",
+                     "Give a coin or toy to charity together.", "Call or visit a grandparent or elder.",
+                     "Make an Eid card for someone we love."], checkbox=True, gap=8*mm, size=10)
+    y = section(c, y-2*mm, "Eid morning: our favourite book from the month")
+    lines(c, y, ["Title: ________________________________________",
+                 "The page we loved most: ________________________________________"], gap=9*mm, size=10)
+    c.showPage(); c.save()
+
+def small_town_binge_tracker():
+    c = canvas.Canvas(str(OUT / "small-town-romance-series-to-binge-in-order.pdf"), pagesize=A4)
+    y = header(c, "Small-Town Romance Binge Tracker", "Read in order: the neighbours are the reward.")
+    y = section(c, y, "Heat-level key")
+    y = lines(c, y, ["Sweet / clean: Sweet Magnolias, Chesapeake Shores",
+                     "Warm open-door: Virgin River, Lucky Harbor, Fool's Gold",
+                     "Spicy: Knockemout, Bellinger Sisters"], checkbox=True, gap=8*mm, size=10)
+    y = section(c, y-2*mm, "Series I am bingeing (tick each finished book)")
+    rows = ["Virgin River (Carr) - I am on book: ____   [ ] [ ] [ ] [ ] [ ] [ ]",
+            "Sweet Magnolias (Woods) - I am on book: ____   [ ] [ ] [ ] [ ] [ ]",
+            "Knockemout (Score) - [ ] Never Got Over  [ ] Hide from Light  [ ] Left Behind",
+            "My next town: ____________________  first book ready? [ ]"]
+    y = lines(c, y, rows, gap=10*mm, size=10)
+    y = section(c, y-2*mm, "Favourite couples, town by town")
+    y = lines(c, y, [f"{i}. ____________________ + ____________________  (town: ____________)" for i in range(1,5)], gap=9*mm, size=10)
+    y = section(c, y-2*mm, "Binge rhythm")
+    lines(c, y, ["Alternate long and short: a 20-book town, then a trilogy.",
+                 "Commit to order for the first three books of any series."], checkbox=True, gap=8*mm, size=10)
+    c.showPage(); c.save()
+
+
 if __name__ == "__main__":
-    bedtime(); kindness(); bilingual(); arabic_tracker(); dinosaur(); bilingual_planner(); romantic_tracker(); clean_checklist(); librarian_tracker(); ai_voice_checklist(); discussion_cards(); small_town_paths(); christmas_eve_planner(); winter_activity_pack(); bookshop_bakery_tracker(); feelings_pack(); arabic_games_card(); protector_tracker(); space_explorer_log(); graphic_novel_tracker(); quiz_quality_checklist(); reading_routine_tracker()
+    bedtime(); kindness(); bilingual(); arabic_tracker(); dinosaur(); bilingual_planner(); romantic_tracker(); clean_checklist(); librarian_tracker(); ai_voice_checklist(); discussion_cards(); small_town_paths(); christmas_eve_planner(); winter_activity_pack(); bookshop_bakery_tracker(); feelings_pack(); arabic_games_card(); protector_tracker(); space_explorer_log(); graphic_novel_tracker(); quiz_quality_checklist(); reading_routine_tracker(); ramadan_eid_tracker(); small_town_binge_tracker()
     print("gift PDFs:", sorted(p.name for p in OUT.glob("*.pdf")))
