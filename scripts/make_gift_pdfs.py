@@ -415,7 +415,47 @@ def small_town_binge_tracker():
                  "Commit to order for the first three books of any series."], checkbox=True, gap=8*mm, size=10)
     c.showPage(); c.save()
 
+def new_year_goal_tracker():
+    c = canvas.Canvas(str(OUT / "new-year-goal-setting-picture-books-kids.pdf"), pagesize=A4)
+    y = header(c, "New Year Goal Tracker for Kids", "One small goal, one week at a time. Shrink it, never quit it.")
+    y = section(c, y, "Wish or goal? Sort them (a goal has steps you can take)")
+    y = lines(c, y, ["Wish: ________________________________________",
+                     "Wish: ________________________________________",
+                     "Goal: ________________________________________",
+                     "Goal: ________________________________________"], gap=9*mm, size=10)
+    y = section(c, y-2*mm, "My one small goal this week")
+    y = lines(c, y, ["I will: ________________________________________",
+                     "When? (after breakfast / before bed): ____________________",
+                     "Who can help me? ________________________________________"], gap=9*mm, size=10)
+    y = section(c, y-2*mm, "Tick each day I tried")
+    rows = [f"Week {w}:  Mon [ ]  Tue [ ]  Wed [ ]  Thu [ ]  Fri [ ]  Sat [ ]  Sun [ ]" for w in range(1,4)]
+    y = lines(c, y, rows, gap=9*mm, size=11)
+    y = section(c, y-2*mm, "Sunday review (with hot chocolate, not a verdict)")
+    lines(c, y, ["It worked - renew it or grow it a little: [ ]",
+                 "It slipped - shrink it to: ________________________________________",
+                 "Someone I helped this week: ________________________________________"], gap=9*mm, size=10)
+    c.showPage(); c.save()
+
+def winter_break_bingo():
+    c = canvas.Canvas(str(OUT / "winter-break-boredom-busters-book-based-activities-families.pdf"), pagesize=A4)
+    y = header(c, "Winter Break Family Activity Bingo", "One activity a day. Five in a row wins the break.")
+    y = section(c, y, "Bingo card (tick each square you finish)")
+    y = lines(c, y, ["[ ] Blanket-fort read-in   [ ] Recipe reading   [ ] Story chain",
+                     "[ ] Book then film   [ ] Winter word walk   [ ] Acrostic poem",
+                     "[ ] Write a sequel   [ ] Book flood night   [ ] Thank-you note",
+                     "[ ] Read to a pet/toy   [ ] Graphic novel day   [ ] Family newspaper"], gap=9*mm, size=10)
+    y = section(c, y-2*mm, "Today's shape (not a schedule)")
+    y = lines(c, y, ["Something active: ________________________________________",
+                     "Something quiet: ________________________________________",
+                     "Something made: ________________________________________",
+                     "One family thing: ________________________________________"], gap=9*mm, size=10)
+    y = section(c, y-2*mm, "Book flood night checklist")
+    lines(c, y, ["A book for everyone (new, used, or swapped).",
+                 "Something warm to drink.",
+                 "Screens off, blankets on, read together."], checkbox=True, gap=8*mm, size=10)
+    c.showPage(); c.save()
+
 
 if __name__ == "__main__":
-    bedtime(); kindness(); bilingual(); arabic_tracker(); dinosaur(); bilingual_planner(); romantic_tracker(); clean_checklist(); librarian_tracker(); ai_voice_checklist(); discussion_cards(); small_town_paths(); christmas_eve_planner(); winter_activity_pack(); bookshop_bakery_tracker(); feelings_pack(); arabic_games_card(); protector_tracker(); space_explorer_log(); graphic_novel_tracker(); quiz_quality_checklist(); reading_routine_tracker(); ramadan_eid_tracker(); small_town_binge_tracker()
+    bedtime(); kindness(); bilingual(); arabic_tracker(); dinosaur(); bilingual_planner(); romantic_tracker(); clean_checklist(); librarian_tracker(); ai_voice_checklist(); discussion_cards(); small_town_paths(); christmas_eve_planner(); winter_activity_pack(); bookshop_bakery_tracker(); feelings_pack(); arabic_games_card(); protector_tracker(); space_explorer_log(); graphic_novel_tracker(); quiz_quality_checklist(); reading_routine_tracker(); ramadan_eid_tracker(); small_town_binge_tracker(); new_year_goal_tracker(); winter_break_bingo()
     print("gift PDFs:", sorted(p.name for p in OUT.glob("*.pdf")))
