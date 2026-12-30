@@ -456,6 +456,46 @@ def winter_break_bingo():
     c.showPage(); c.save()
 
 
+def first_chapter_ladder():
+    c = canvas.Canvas(str(OUT / "first-chapter-books-new-independent-readers-ages-6-8.pdf"), pagesize=A4)
+    y = header(c, "First Chapter Book Ladder", "For ages 6-8: climb at your own pace. Rereading counts.")
+    y = section(c, y, "Rung 1 - Bridge books (pictures carry half the story)")
+    y = lines(c, y, ["Mercy Watson to the Rescue (DiCamillo)", "Frog and Toad Are Friends (Lobel)", "Henry and Mudge (Rylant)"], checkbox=True, gap=8*mm, size=10)
+    y = section(c, y-2*mm, "Rung 2 - Early chapter series (short chapters, many pictures)")
+    y = lines(c, y, ["The Princess in Black (Hale & Hale) - I am on book: ____",
+                     "Owl Diaries (Elliott) - I am on book: ____",
+                     "Dragon Masters (West) - I am on book: ____",
+                     "Zoey and Sassafras (Citro) - I am on book: ____",
+                     "Meet Yasmin! (Faruqi) - I am on book: ____"], checkbox=True, gap=8*mm, size=10)
+    y = section(c, y-2*mm, "Rung 3 - First full-length chapter books")
+    y = lines(c, y, ["Magic Tree House (Osborne) - I am on book: ____",
+                     "Ivy + Bean (Barrows) - I am on book: ____",
+                     "Junie B. Jones (Park) - I am on book: ____",
+                     "Nate the Great (Sharmat) - I am on book: ____"], checkbox=True, gap=8*mm, size=10)
+    y = section(c, y-2*mm, "Before I finish this book...")
+    lines(c, y, ["Is the next book in my series already on the shelf?",
+                 "My favourite page so far: ____________________",
+                 "One word for this book: ____________________"], checkbox=True, gap=8*mm, size=10)
+    c.showPage(); c.save()
+
+def cozy_winter_tracker():
+    c = canvas.Canvas(str(OUT / "cozy-winter-mysteries-to-read-by-the-fire.pdf"), pagesize=A4)
+    y = header(c, "Cozy Winter Mystery Tracker", "Alternate dark classics with gentle cozies. Mind the label.")
+    y = section(c, y, "The fireside shelf, by warmth")
+    y = lines(c, y, ["Gentlest: Rest Ye Murdered Gentlemen (Delany)",
+                     "Warm village: A Fatal Grace (Penny), The Thursday Murder Club (Osman)",
+                     "Puzzle-box: Magpie Murders (Horowitz), The Christmas Murder Game (Benedict)",
+                     "Classic chill: Hercule Poirot's Christmas (Christie), Mystery in White (Farjeon)",
+                     "Short & sharp: The Mistletoe Murder (James)"], checkbox=True, gap=8*mm, size=10)
+    y = section(c, y-2*mm, "My winter stack (alternate the weight)")
+    y = lines(c, y, [f"{i}. ______________________________  warmth: gentle / warm / dark" for i in range(1,6)], gap=9*mm, size=10)
+    y = section(c, y-2*mm, "Suspect & clue log (one line per book)")
+    y = lines(c, y, [f"{i}. Book: __________________  My suspect: ______________  Right? [ ]" for i in range(1,5)], gap=9*mm, size=10)
+    y = section(c, y-2*mm, "Fireside rules")
+    lines(c, y, ["Keep a story collection in reserve for one-story evenings.",
+                 "Choose by the evening I want, not by the cover."], checkbox=True, gap=8*mm, size=10)
+    c.showPage(); c.save()
+
 if __name__ == "__main__":
-    bedtime(); kindness(); bilingual(); arabic_tracker(); dinosaur(); bilingual_planner(); romantic_tracker(); clean_checklist(); librarian_tracker(); ai_voice_checklist(); discussion_cards(); small_town_paths(); christmas_eve_planner(); winter_activity_pack(); bookshop_bakery_tracker(); feelings_pack(); arabic_games_card(); protector_tracker(); space_explorer_log(); graphic_novel_tracker(); quiz_quality_checklist(); reading_routine_tracker(); ramadan_eid_tracker(); small_town_binge_tracker(); new_year_goal_tracker(); winter_break_bingo()
+    bedtime(); kindness(); bilingual(); arabic_tracker(); dinosaur(); bilingual_planner(); romantic_tracker(); clean_checklist(); librarian_tracker(); ai_voice_checklist(); discussion_cards(); small_town_paths(); christmas_eve_planner(); winter_activity_pack(); bookshop_bakery_tracker(); feelings_pack(); arabic_games_card(); protector_tracker(); space_explorer_log(); graphic_novel_tracker(); quiz_quality_checklist(); reading_routine_tracker(); ramadan_eid_tracker(); small_town_binge_tracker(); new_year_goal_tracker(); winter_break_bingo(); first_chapter_ladder(); cozy_winter_tracker()
     print("gift PDFs:", sorted(p.name for p in OUT.glob("*.pdf")))
