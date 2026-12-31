@@ -496,6 +496,49 @@ def cozy_winter_tracker():
                  "Choose by the evening I want, not by the cover."], checkbox=True, gap=8*mm, size=10)
     c.showPage(); c.save()
 
+def january_reset_planner():
+    c = canvas.Canvas(str(OUT / "january-reset-for-teachers-ai-tools-restart-term-calmly.pdf"), pagesize=A4)
+    y = header(c, "January Reset Planner for Teachers", "Routines first, content second. One calm hour, not one lost weekend.")
+    y = section(c, y, "The one-hour desk reset")
+    y = lines(c, y, ["Adapt last term's best lesson structure to the January topic (MagicSchool).",
+                     "Draft the family message from bullet points; rewrite first + last lines myself.",
+                     "Choose ONE routine to reteach on day one: ____________________"], checkbox=True, gap=8*mm, size=10)
+    y = section(c, y-2*mm, "Week one: rhythm")
+    y = lines(c, y, ["Familiar reading at 2-3 levels ready (Diffit).",
+                     "Three-question exit ticket each day: routine + content.",
+                     "Light-touch feedback inside Docs (Brisk) - read before sending."], checkbox=True, gap=8*mm, size=10)
+    y = section(c, y-2*mm, "Week two: gentle ramp")
+    y = lines(c, y, ["Unit planned backwards from one good final assessment.",
+                     "Leveled versions of core reading prepared before Monday.",
+                     "Early finishers pointed to guided practice (Khanmigo)."], checkbox=True, gap=8*mm, size=10)
+    y = section(c, y-2*mm, "Never automate")
+    lines(c, y, ["Relationships, judgment about students, my own January energy.",
+                 "No student names or identifiable work in general AI tools."], checkbox=True, gap=8*mm, size=10)
+    c.showPage(); c.save()
+
+def new_year_words_cards():
+    c = canvas.Canvas(str(OUT / "bilingual-arabic-english-new-year-words-family-traditions.pdf"), pagesize=A4)
+    y = header(c, "New Year Words & Wishes Cards", "Arabic + English: say the phrase at the moment it belongs to.")
+    y = section(c, y, "Cut-out greeting cards (say it, then use it for real)")
+    y = lines(c, y, ["Sana sa'ida! = Happy New Year!",
+                     "Kul 'am wa antum bi-khayr = May you be well every year.",
+                     "'Am jadeed = a new year    |    Bidayah jadeedah = a new beginning",
+                     "Umniya = a wish    |    Shukran = thank you    |    'A'ila = family"], gap=9*mm, size=11)
+    y = section(c, y-2*mm, "Our family umniya (wish) card")
+    y = lines(c, y, ["My wish in Arabic: ________________________________________",
+                     "My wish in English: ________________________________________",
+                     "One small step this week: ________________________________________"], gap=10*mm, size=10)
+    y = section(c, y-2*mm, "Year-in-review photo story")
+    y = lines(c, y, ["Spring photo - what happened? ______________________________",
+                     "Summer photo - what happened? ______________________________",
+                     "Autumn photo - what happened? ______________________________",
+                     "Winter photo - what happened? ______________________________"], gap=9*mm, size=10)
+    y = section(c, y-2*mm, "This week we will")
+    lines(c, y, ["Make the wish call to grandparents - greeting delivered by me!",
+                 "Name one dish and its wish in both languages.",
+                 "Read one book twice: once in each language."], checkbox=True, gap=8*mm, size=10)
+    c.showPage(); c.save()
+
 if __name__ == "__main__":
-    bedtime(); kindness(); bilingual(); arabic_tracker(); dinosaur(); bilingual_planner(); romantic_tracker(); clean_checklist(); librarian_tracker(); ai_voice_checklist(); discussion_cards(); small_town_paths(); christmas_eve_planner(); winter_activity_pack(); bookshop_bakery_tracker(); feelings_pack(); arabic_games_card(); protector_tracker(); space_explorer_log(); graphic_novel_tracker(); quiz_quality_checklist(); reading_routine_tracker(); ramadan_eid_tracker(); small_town_binge_tracker(); new_year_goal_tracker(); winter_break_bingo(); first_chapter_ladder(); cozy_winter_tracker()
+    bedtime(); kindness(); bilingual(); arabic_tracker(); dinosaur(); bilingual_planner(); romantic_tracker(); clean_checklist(); librarian_tracker(); ai_voice_checklist(); discussion_cards(); small_town_paths(); christmas_eve_planner(); winter_activity_pack(); bookshop_bakery_tracker(); feelings_pack(); arabic_games_card(); protector_tracker(); space_explorer_log(); graphic_novel_tracker(); quiz_quality_checklist(); reading_routine_tracker(); ramadan_eid_tracker(); small_town_binge_tracker(); new_year_goal_tracker(); winter_break_bingo(); first_chapter_ladder(); cozy_winter_tracker(); january_reset_planner(); new_year_words_cards()
     print("gift PDFs:", sorted(p.name for p in OUT.glob("*.pdf")))
